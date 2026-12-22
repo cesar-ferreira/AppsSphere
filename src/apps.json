@@ -1,0 +1,371 @@
+{
+  "screens": [
+    "contagem",
+    "weight",
+    "habitype",
+    "sleep"
+  ],
+  "apps": [
+    {
+      "id": "weight",
+      "area": "health",
+      "name": {
+        "en": "My Weight",
+        "pt": "Meu Peso"
+      },
+      "play": "br.com.appssphere.weight",
+      "ios": "6753625147",
+      "backup": "free",
+      "policy": {
+        "en": "english-weight-privacy-policy",
+        "pt": "weight-privacy-policy"
+      },
+      "pitch": {
+        "en": "Weigh-ins, goals and profiles",
+        "pt": "Pesagens, meta e perfis"
+      },
+      "benefits": {
+        "en": [
+          "A goal with a date to reach it",
+          "The trend without the daily ups and downs",
+          "Weigh-in reminder"
+        ],
+        "pt": [
+          "Meta com data para chegar",
+          "Tendência sem o sobe e desce do dia",
+          "Lembrete da pesagem"
+        ]
+      }
+    },
+    {
+      "id": "bodyfat",
+      "area": "health",
+      "name": {
+        "en": "AdipoMeter",
+        "pt": "Body Fat"
+      },
+      "play": "br.com.appssphere.adipometer",
+      "backup": "free",
+      "policy": {
+        "en": "english-adipometer-policy-privacy",
+        "pt": "adipometer-policy-privacy"
+      },
+      "pitch": {
+        "en": "Body fat from skinfolds",
+        "pt": "Gordura corporal por dobras"
+      },
+      "benefits": {
+        "en": [
+          "3, 4 and 7 skinfold protocols",
+          "A report ready for your client",
+          "Works with a regular caliper"
+        ],
+        "pt": [
+          "Protocolos de 3, 4 e 7 dobras",
+          "Relatório pronto para o paciente",
+          "Funciona com adipômetro comum"
+        ]
+      }
+    },
+    {
+      "id": "bmi",
+      "area": "health",
+      "name": {
+        "en": "Easy BMI",
+        "pt": "Easy BMI"
+      },
+      "play": "br.com.appssphere.imc",
+      "ios": "6753805757",
+      "backup": "none",
+      "policy": {
+        "en": "english-bmi-policy-privacy",
+        "pt": "policy-privacy"
+      },
+      "pitch": {
+        "en": "BMI for adults and children",
+        "pt": "IMC para adultos e crianças"
+      },
+      "benefits": {
+        "en": [
+          "WHO growth charts for children",
+          "A profile for everyone at home",
+          "What each range means"
+        ],
+        "pt": [
+          "Curvas da OMS para crianças",
+          "Um perfil para cada pessoa da casa",
+          "O que cada faixa quer dizer"
+        ]
+      }
+    },
+    {
+      "id": "bmr",
+      "area": "health",
+      "name": {
+        "en": "BMR Calculator",
+        "pt": "BMR Calculator"
+      },
+      "play": "br.com.appssphere.bmr",
+      "ios": "6753805979",
+      "backup": "none",
+      "policy": {
+        "en": "english-bmr-privacy-policy",
+        "pt": "bmr-privacy-policy"
+      },
+      "pitch": {
+        "en": "How many calories you burn",
+        "pt": "Quantas calorias você gasta"
+      },
+      "benefits": {
+        "en": [
+          "Three trusted formulas",
+          "Burn based on your activity level",
+          "Burn history"
+        ],
+        "pt": [
+          "Três fórmulas reconhecidas",
+          "Gasto com o seu nível de atividade",
+          "Histórico do gasto"
+        ]
+      }
+    },
+    {
+      "id": "lean",
+      "area": "health",
+      "name": {
+        "en": "Lean Mass Calculator",
+        "pt": "Massa Magra"
+      },
+      "play": "br.com.appssphere.lbmcalculator",
+      "ios": "6753761892",
+      "backup": "free",
+      "policy": {
+        "en": "english-ffm-privacy-policy",
+        "pt": "ffm-privacy-policy"
+      },
+      "pitch": {
+        "en": "Lean mass and index",
+        "pt": "Massa magra e índice"
+      },
+      "benefits": {
+        "en": [
+          "Boer, James and Hume",
+          "Lean body mass index",
+          "A report for each client"
+        ],
+        "pt": [
+          "Boer, James e Hume",
+          "Índice de massa magra",
+          "Relatório por paciente"
+        ]
+      }
+    },
+    {
+      "id": "habitype",
+      "area": "routine",
+      "name": {
+        "en": "Habitype",
+        "pt": "Habitype"
+      },
+      "play": "br.com.appssphere.habitype",
+      "ios": "6758620961",
+      "backup": "premium",
+      "policy": {
+        "en": "english-habitype-policy-privacy",
+        "pt": "habitype-policy-privacy"
+      },
+      "pitch": {
+        "en": "Habits and your year on a map",
+        "pt": "Hábitos e o ano num mapa"
+      },
+      "benefits": {
+        "en": [
+          "The whole year on one map",
+          "A reminder for each habit",
+          "Streaks and stats"
+        ],
+        "pt": [
+          "O ano inteiro num mapa",
+          "Lembrete para cada hábito",
+          "Sequências e estatísticas"
+        ]
+      }
+    },
+    {
+      "id": "contagem",
+      "area": "routine",
+      "name": {
+        "en": "Birthday Countdown",
+        "pt": "Contagem"
+      },
+      "play": "br.com.appssphere.countdown",
+      "backup": "free",
+      "policy": {
+        "en": "english-countdown-policy-privacy",
+        "pt": "countdown-policy-privacy"
+      },
+      "pitch": {
+        "en": "Birthdays and dates that matter",
+        "pt": "Aniversários e datas que importam"
+      },
+      "benefits": {
+        "en": [
+          "Countdown on the home screen widget",
+          "Gift and message ideas",
+          "A reminder before each date"
+        ],
+        "pt": [
+          "Contagem regressiva no widget",
+          "Ideias de presente e de mensagem",
+          "Aviso antes de cada data"
+        ]
+      }
+    },
+    {
+      "id": "led",
+      "area": "utilities",
+      "name": {
+        "en": "LED Scroller",
+        "pt": "LED Scroller"
+      },
+      "play": "br.com.appssphere.scroller",
+      "ios": "6769768059",
+      "backup": "none",
+      "policy": {
+        "en": "english-scroller-policy-privacy",
+        "pt": "scroller-policy-privacy"
+      },
+      "pitch": {
+        "en": "An LED sign on your phone",
+        "pt": "Letreiro de LED no celular"
+      },
+      "benefits": {
+        "en": [
+          "Full-screen scrolling text",
+          "LED fonts and colors",
+          "For concerts, parties and airports"
+        ],
+        "pt": [
+          "Texto rolando em tela cheia",
+          "Fontes e cores de LED",
+          "Para shows, festas e aeroporto"
+        ]
+      }
+    },
+    {
+      "id": "sleep",
+      "area": "utilities",
+      "name": {
+        "en": "Sleep Sounds",
+        "pt": "Sons para dormir"
+      },
+      "play": "br.com.appssphere.whitenoise",
+      "backup": "none",
+      "policy": {
+        "en": "english-whitenoise-policy-privacy",
+        "pt": "whitenoise-policy-privacy"
+      },
+      "pitch": {
+        "en": "White noise and nature sounds",
+        "pt": "Ruído branco e sons da natureza"
+      },
+      "benefits": {
+        "en": [
+          "Mix rain, wind and fireplace",
+          "A timer that turns itself off",
+          "Works offline"
+        ],
+        "pt": [
+          "Misture chuva, vento e lareira",
+          "Timer que desliga sozinho",
+          "Funciona sem internet"
+        ]
+      }
+    },
+    {
+      "id": "pet",
+      "area": "routine",
+      "name": {
+        "en": "Kuido",
+        "pt": "Kuido"
+      },
+      "pitch": {
+        "en": "Your pet's vaccines and care, on time",
+        "pt": "Os cuidados do seu pet em dia"
+      },
+      "number": "2",
+      "unit": {
+        "en": "pets",
+        "pt": "pets"
+      }
+    },
+    {
+      "id": "lista",
+      "area": "routine",
+      "name": {
+        "en": "Shopping List",
+        "pt": "Lista de Compras"
+      },
+      "pitch": {
+        "en": "Grocery lists with prices and a running total",
+        "pt": "Listas de compras com preço e mercado"
+      },
+      "number": "12",
+      "unit": {
+        "en": "items",
+        "pt": "itens"
+      }
+    },
+    {
+      "id": "combinado",
+      "area": "utilities",
+      "name": {
+        "en": "Combinado",
+        "pt": "Combinado"
+      },
+      "pitch": {
+        "en": "Estimates and clients for people who do services",
+        "pt": "Orçamentos e clientes de quem presta serviço"
+      },
+      "number": "48",
+      "unit": {
+        "en": "estimates",
+        "pt": "orçamentos"
+      }
+    },
+    {
+      "id": "vehicle",
+      "area": "utilities",
+      "name": {
+        "en": "AutoGerente",
+        "pt": "AutoGerente"
+      },
+      "pitch": {
+        "en": "Your car's fill-ups and maintenance",
+        "pt": "Abastecimentos e manutenções do carro"
+      },
+      "number": "2",
+      "unit": {
+        "en": "vehicles",
+        "pt": "veículos"
+      }
+    },
+    {
+      "id": "escala",
+      "area": "routine",
+      "name": {
+        "pt": "Minha 5x2"
+      },
+      "langs": [
+        "pt"
+      ],
+      "pitch": {
+        "pt": "Sua escala 5x2 com folgas e feriados"
+      },
+      "number": "5x2",
+      "unit": {
+        "pt": "escala"
+      }
+    }
+  ]
+}

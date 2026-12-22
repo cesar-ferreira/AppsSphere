@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://appssphere.com.br/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/privacidade/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/pt/privacidade/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/privacidade/"/>
+  </url>
+</urlset>

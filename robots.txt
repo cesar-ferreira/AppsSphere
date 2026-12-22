@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://appssphere.com.br/sitemap.xml

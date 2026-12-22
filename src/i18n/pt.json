@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "title": "Apps Sphere: apps simples para a saúde e a rotina",
+    "description": "Apps para Android e iPhone que funcionam sem internet e sem criar conta. O que você registra fica no seu celular, e dá para começar de graça."
+  },
+  "nav": {
+    "skip": "Pular para o conteúdo",
+    "sections": "Seções",
+    "menu": "Menu",
+    "apps": "Apps",
+    "soon": "Em breve",
+    "how": "Como funciona",
+    "faq": "Perguntas",
+    "cta": "Ver os apps",
+    "otherLang": "English",
+    "home": "Apps Sphere, página inicial"
+  },
+  "hero": {
+    "eyebrow": "Para Android e iPhone",
+    "title": "Apps simples para a saúde e a rotina.",
+    "text": "Todos funcionam sem internet e sem criar conta. O que você registra fica no seu celular, e dá para começar de graça.",
+    "art": "Exemplos de números dos apps: 1.540 kcal por dia, 21 dias seguidos, faltam 5 dias e 8 horas de sono",
+    "kcalNumber": "1.540",
+    "kcal": "kcal por dia",
+    "streak": "dias seguidos",
+    "days": "dias",
+    "sleep": "horas de sono"
+  },
+  "chips": {
+    "free": "Grátis para começar",
+    "account": "Sem conta",
+    "offline": "Funciona sem internet"
+  },
+  "apps": {
+    "eyebrow": "Catálogo",
+    "title": "Escolha um app",
+    "text": "São {play} apps na Google Play, e {ios} deles também estão na App Store.",
+    "health": "Saúde e corpo",
+    "routine": "Rotina",
+    "utilities": "Utilidades",
+    "onPlay": "{name} na Google Play",
+    "onApple": "{name} na App Store"
+  },
+  "screens": {
+    "eyebrow": "Por dentro",
+    "title": "Veja antes de baixar.",
+    "text": "Telas de quatro apps da família.",
+    "alt": "Tela do app {name}"
+  },
+  "how": {
+    "eyebrow": "Como funciona",
+    "title": "O que você registra fica no seu celular.",
+    "text": "Não temos servidor e nenhum app pede conta. Seus registros não passam por nós.",
+    "cta": "Ler sobre privacidade",
+    "accountTitle": "Sem conta",
+    "accountText": "Abra e use. Ninguém pede e-mail nem senha.",
+    "offlineTitle": "Funciona sem internet",
+    "offlineText": "No avião, na estrada ou sem sinal, seus registros continuam à mão.",
+    "freeTitle": "Grátis para começar",
+    "freeText": "Baixe e use de graça, com anúncios. O Premium tira os anúncios.",
+    "languageTitle": "No idioma do seu celular",
+    "languageText": "Todos os apps estão em pelo menos 17 idiomas."
+  },
+  "soon": {
+    "eyebrow": "Em breve",
+    "title": "Mais apps chegando à família.",
+    "text": "Nascem sobre uma base comum, o Sphere Core. Por isso já chegam com backup em arquivo, lixeira, lembretes e modo escuro.",
+    "store": "Em breve na Google Play"
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "text": "Não achou sua dúvida? Escreva para",
+    "accountQ": "Preciso criar conta?",
+    "accountA": "Não. Os apps funcionam sem conta e sem login.",
+    "offlineQ": "Funciona sem internet?",
+    "offlineA": "Sim. Só os anúncios e as compras precisam de conexão. O resto continua igual.",
+    "iphoneQ": "Tem para iPhone?",
+    "iphoneA": "Estes já estão na App Store: {iosApps}. Os outros, por enquanto, só na Google Play.",
+    "premiumQ": "O que é grátis e o que é Premium?",
+    "premiumA": "Todos podem ser baixados e usados de graça, com anúncios. O Premium tira os anúncios e, em alguns apps, libera recursos extras. O preço aparece antes de você confirmar a compra.",
+    "backupQ": "Como levo meus dados para outro celular?",
+    "backupA": "Depende do app. {backupFree} salvam um arquivo de backup que você abre no celular novo. No {backupPremium}, o backup faz parte do Premium. A assinatura volta pela sua conta da loja.",
+    "languageQ": "Em quais idiomas os apps estão?",
+    "languageA": "Os apps seguem o idioma do seu celular. Todos têm pelo menos 17 idiomas, entre eles português, inglês e espanhol."
+  },
+  "closing": {
+    "title": "Escolha um app e comece agora.",
+    "text": "Sem conta, sem internet e grátis para começar."
+  },
+  "footer": {
+    "text": "Apps simples para o dia a dia. O que você registra fica no seu celular.",
+    "apps": "Apps",
+    "help": "Ajuda",
+    "legal": "Legal",
+    "faq": "Perguntas frequentes",
+    "contact": "Fale com a gente",
+    "privacy": "Política de privacidade",
+    "terms": "Termos de uso",
+    "marks": "Google Play é uma marca da Google LLC. App Store é uma marca da Apple Inc."
+  },
+  "privacy": {
+    "metaTitle": "Privacidade · Apps Sphere",
+    "metaDescription": "O que fica no seu celular, o que os anúncios coletam e a política de privacidade de cada app da Apps Sphere.",
+    "updated": "Atualizado em 22 de dezembro de 2026",
+    "title": "Privacidade",
+    "text": "Um resumo do que vale para os apps e para este site. A política de cada app traz os detalhes e é ela que vale para aquele app.",
+    "dataTitle": "O que você registra",
+    "dataText": "Fica guardado no seu celular. Não temos servidor e não recebemos cópia dos seus registros. Se você salvar um backup ou compartilhar um arquivo, é você quem escolhe para onde ele vai.",
+    "adsTitle": "Anúncios",
+    "adsText": "A versão grátis mostra anúncios do Google AdMob. Para exibir e medir os anúncios, o Google pode coletar o identificador de publicidade, o endereço IP e as interações com o anúncio. O Premium tira os anúncios.",
+    "adsLink": "Como o Google usa esses dados",
+    "buyTitle": "Compras",
+    "buyText": "A Google Play e a App Store cuidam do pagamento. Nós não recebemos os dados do seu cartão.",
+    "siteTitle": "Este site",
+    "siteText": "Não usa cookies, contadores de visita nem scripts de outras empresas. Ele fica hospedado no GitHub Pages, que registra o endereço IP das visitas por segurança.",
+    "listTitle": "Política de cada app",
+    "listText": "O texto abre no GitHub, onde publicamos as políticas.",
+    "open": "Política de privacidade do {name}",
+    "contactTitle": "Dúvidas ou pedidos sobre seus dados",
+    "contactText": "Escreva para",
+    "back": "Voltar para o início"
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "text": "O endereço mudou ou não existe."
+  }
+}

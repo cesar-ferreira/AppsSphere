@@ -1,0 +1,12 @@
+{
+  "name": "appssphere-site",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node tool/build.mjs",
+    "test": "node --test test/",
+    "links": "node tool/links.mjs",
+    "images": "node tool/images.mjs"
+  }
+}

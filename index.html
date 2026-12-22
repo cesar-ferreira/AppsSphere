@@ -1,458 +1,240 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-
-  <title>AppsSphere</title>
-
-  <meta
-    name="description"
-    content="AppsSphere creates high-quality Android and iOS apps focused on productivity, relaxation and modern mobile experiences."
-  />
-
-  <style>
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-    }
-
-    html{
-      scroll-behavior:smooth;
-    }
-
-    body{
-      font-family: Inter, Arial, sans-serif;
-      background:#0b0f19;
-      color:white;
-      overflow-x:hidden;
-    }
-
-    a{
-      text-decoration:none;
-      color:inherit;
-    }
-
-    .container{
-      width:92%;
-      max-width:1200px;
-      margin:auto;
-    }
-
-    /* =========================
-       HEADER
-    ========================== */
-
-    header{
-      min-height:100vh;
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      text-align:center;
-      position:relative;
-      overflow:hidden;
-    }
-
-    .bg-glow{
-      position:absolute;
-      width:600px;
-      height:600px;
-      background:radial-gradient(circle, rgba(86,126,255,0.35), transparent 70%);
-      filter:blur(60px);
-      top:-150px;
-      left:50%;
-      transform:translateX(-50%);
-      z-index:0;
-    }
-
-    .hero{
-      position:relative;
-      z-index:2;
-    }
-
-    .hero h1{
-      font-size:72px;
-      margin-bottom:20px;
-      letter-spacing:-2px;
-    }
-
-    .hero p{
-      font-size:22px;
-      color:#b7c0d8;
-      max-width:760px;
-      margin:auto;
-      line-height:1.7;
-    }
-
-    .hero-buttons{
-      margin-top:40px;
-      display:flex;
-      gap:18px;
-      justify-content:center;
-      flex-wrap:wrap;
-    }
-
-    .btn{
-      padding:16px 28px;
-      border-radius:14px;
-      font-weight:700;
-      transition:0.25s;
-      display:inline-block;
-    }
-
-    .btn-primary{
-      background:white;
-      color:black;
-    }
-
-    .btn-primary:hover{
-      transform:translateY(-2px);
-      opacity:0.95;
-    }
-
-    .btn-secondary{
-      background:#1b2335;
-      border:1px solid rgba(255,255,255,0.08);
-    }
-
-    .btn-secondary:hover{
-      background:#26304a;
-    }
-
-    /* =========================
-       SECTION
-    ========================== */
-
-    section{
-      padding:110px 0;
-    }
-
-    .section-title{
-      font-size:42px;
-      margin-bottom:18px;
-      letter-spacing:-1px;
-    }
-
-    .section-subtitle{
-      color:#a5afc5;
-      margin-bottom:50px;
-      max-width:700px;
-      line-height:1.7;
-    }
-
-    /* =========================
-       APPS GRID
-    ========================== */
-
-    .apps-grid{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
-      gap:28px;
-    }
-
-    .app-card{
-      background:rgba(255,255,255,0.03);
-      border:1px solid rgba(255,255,255,0.06);
-      border-radius:24px;
-      overflow:hidden;
-      transition:0.3s ease;
-      backdrop-filter:blur(10px);
-    }
-
-    .app-card:hover{
-      transform:translateY(-6px);
-      border-color:rgba(255,255,255,0.15);
-    }
-
-    .app-image{
-      width:100%;
-      height:220px;
-      object-fit:cover;
-      background:#121826;
-    }
-
-    .app-content{
-      padding:26px;
-    }
-
-    .app-content h3{
-      font-size:28px;
-      margin-bottom:12px;
-    }
-
-    .app-content p{
-      color:#aab4cb;
-      line-height:1.7;
-      margin-bottom:24px;
-      min-height:78px;
-    }
-
-    .store-buttons{
-      display:flex;
-      gap:14px;
-      flex-wrap:wrap;
-    }
-
-    /* =========================
-       INFO BLOCKS
-    ========================== */
-
-    .info-grid{
-      display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
-      gap:24px;
-    }
-
-    .info-card{
-      background:rgba(255,255,255,0.03);
-      border:1px solid rgba(255,255,255,0.06);
-      border-radius:24px;
-      padding:32px;
-    }
-
-    .info-card h3{
-      font-size:24px;
-      margin-bottom:14px;
-    }
-
-    .info-card p{
-      color:#aab4cb;
-      line-height:1.7;
-    }
-
-    /* =========================
-       FOOTER
-    ========================== */
-
-    footer{
-      padding:60px 0;
-      text-align:center;
-      border-top:1px solid rgba(255,255,255,0.06);
-      color:#8892ab;
-    }
-
-    /* =========================
-       MOBILE
-    ========================== */
-
-    @media(max-width:768px){
-
-      .hero h1{
-        font-size:48px;
-      }
-
-      .hero p{
-        font-size:18px;
-      }
-
-      .section-title{
-        font-size:34px;
-      }
-
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apps Sphere: simple apps for your health and routine</title>
+  <meta name="description" content="Android and iPhone apps that work offline and without an account. What you record stays on your phone, and you can start for free.">
+  <link rel="canonical" href="https://appssphere.com.br/">
+  <link rel="alternate" hreflang="en" href="https://appssphere.com.br/">
+  <link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/">
+  <link rel="alternate" hreflang="x-default" href="https://appssphere.com.br/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Apps Sphere">
+  <meta property="og:title" content="Apps Sphere: simple apps for your health and routine">
+  <meta property="og:description" content="Android and iPhone apps that work offline and without an account. What you record stays on your phone, and you can start for free.">
+  <meta property="og:url" content="https://appssphere.com.br/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://appssphere.com.br/assets/og-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f9faf3">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111410">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Apps Sphere","url":"https://appssphere.com.br/","logo":"https://appssphere.com.br/assets/apple-touch-icon.png","sameAs":["https://play.google.com/store/apps/developer?id=AppsSphere","https://apps.apple.com/developer/id1843422364"]}</script>
 </head>
 <body>
-
-  <!-- HERO -->
-  <header>
-    <div class="bg-glow"></div>
-
-    <div class="container hero">
-      <h1>AppsSphere</h1>
-
-      <p>
-        We create elegant and high-quality mobile applications focused on
-        productivity, relaxation and modern user experiences for Android and iOS users worldwide.
-      </p>
-
-      <div class="hero-buttons">
-        <a href="#apps" class="btn btn-primary">
-          Explore Apps
-        </a>
-
-        <a href="mailto:support@appssphere.com.br" class="btn btn-secondary">
-          Contact Support
-        </a>
-      </div>
-    </div>
+  <svg class="sprite" aria-hidden="true"><symbol id="cookie" viewBox="0 0 100 100"><path d="M50 2L54 3L58 6L61 9L64 11L68 11L72 11L77 11L81 13L83 17L84 21L85 26L86 29L89 32L92 35L95 38L97 42L97 46L95 50L92 54L91 57L91 61L92 65L93 70L92 74L89 77L84 79L80 80L77 82L74 85L72 89L70 93L66 95L62 95L58 94L54 92L50 92L46 92L42 94L38 95L34 95L30 93L28 89L26 85L23 82L20 80L16 79L11 77L8 74L7 70L8 65L9 61L9 57L8 54L5 50L3 46L3 42L5 38L8 35L11 32L14 29L15 26L16 21L17 17L19 13L23 11L28 11L32 11L36 11L39 9L42 6L46 3Z"/></symbol><symbol id="i-globe" viewBox="0 0 24 24"><path d="M12 4.5a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15zM4.5 12h15M12 4.5c2.6 2.4 2.6 12.6 0 15M12 4.5c-2.6 2.4-2.6 12.6 0 15"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol><symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17zM12 7.5V12l3 2"/></symbol><symbol id="i-person" viewBox="0 0 24 24"><path d="M12 11.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM5 20c.8-3.7 3.6-5.5 7-5.5s6.2 1.8 7 5.5"/></symbol><symbol id="i-offline" viewBox="0 0 24 24"><path d="M3.5 3.5l17 17M8.6 15.6a5 5 0 0 1 6.3-.6M5.2 12.2a9.8 9.8 0 0 1 3.6-2.3M12.6 9.1a9.8 9.8 0 0 1 6.2 3.1M2 8.8a14.5 14.5 0 0 1 3.3-2.4M10.2 5.1A14.5 14.5 0 0 1 22 8.8M12 19.5h.01"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="M12 4l2.4 5 5.4.7-4 3.7 1 5.4-4.8-2.6-4.8 2.6 1-5.4-4-3.7 5.4-.7z"/></symbol><symbol id="i-language" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17zM3.5 12h17M12 3.5c2.5 2.5 2.5 14.5 0 17M12 3.5c-2.5 2.5-2.5 14.5 0 17"/></symbol></svg>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="wrap top" id="top">
+    <a class="brand" href="/" aria-label="Apps Sphere, home page"><span class="sc-cookie" aria-hidden="true"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></span>Apps Sphere</a>
+    <nav class="nav" aria-label="Sections">
+      <a class="sc-btn sc-btn-text" href="#apps">Apps</a>
+      <a class="sc-btn sc-btn-text" href="#how-it-works">How it works</a>
+      <a class="sc-btn sc-btn-text" href="#coming-soon">Coming soon</a>
+      <a class="sc-btn sc-btn-text" href="#faq">Questions</a>
+    </nav>
+    <a class="sc-btn sc-btn-text" href="/pt/" hreflang="pt-BR" lang="pt-BR">Português</a>
+    <a class="sc-btn sc-btn-sm" href="#apps">See the apps</a>
+    <details class="menu"><summary><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg>Menu</summary><div>
+      <a href="#apps">Apps</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#coming-soon">Coming soon</a>
+      <a href="#faq">Questions</a>
+      <a href="/pt/" hreflang="pt-BR" lang="pt-BR">Português</a>
+    </div></details>
   </header>
-
-  <!-- APPS -->
-  <section id="apps">
-    <div class="container">
-
-      <h2 class="section-title">Our Apps</h2>
-
-      <p class="section-subtitle">
-        Discover beautifully designed applications built to improve focus,
-        relaxation, productivity and everyday experiences.
-      </p>
-
-      <div class="apps-grid" id="appsContainer"></div>
-
-    </div>
-  </section>
-
-  <!-- INFO -->
-  <section>
-    <div class="container">
-
-      <div class="info-grid">
-
-        <div class="info-card">
-          <h3>About Us</h3>
-
-          <p>
-            AppsSphere is an independent mobile app studio focused on building
-            premium-quality digital experiences with performance, simplicity and elegant design.
-          </p>
+  <main id="content">
+    <section class="hero">
+      <div class="wrap">
+      <div>
+        <span class="eyebrow">For Android and iPhone</span>
+        <h1>Simple apps for your health and routine.</h1>
+        <p class="lead muted">They all work offline and without an account. What you record stays on your phone, and you can start for free.</p>
+        <div class="actions">
+          <a class="sc-btn" href="#apps">See the apps<svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></a>
+          <a class="sc-btn sc-btn-outline" href="https://play.google.com/store/apps/developer?id=AppsSphere" target="_blank" rel="noopener">Google Play</a>
+          <a class="sc-btn sc-btn-outline" href="https://apps.apple.com/developer/id1843422364" target="_blank" rel="noopener">App Store</a>
         </div>
-
-        <div class="info-card">
-          <h3>Privacy</h3>
-
-          <p>
-            Our applications may use trusted third-party services such as analytics,
-            advertising and subscription providers to improve app performance and user experience.
-          </p>
-        </div>
-
-        <div class="info-card">
-          <h3>Support</h3>
-
-          <p>
-            Need help or have questions about our applications?
-            Contact us anytime at:
-            <br><br>
-            <strong>support@appssphere.com.br</strong>
-          </p>
-        </div>
-
+        <div class="chips"><span class="sc-chip"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Free to start</span><span class="sc-chip"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>No account</span><span class="sc-chip"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Works offline</span></div>
       </div>
+      <div class="art" role="img" aria-label="Sample numbers from the apps: 1,540 kcal a day, 21 days in a row, 5 days to go and 8 hours of sleep">
+        <span class="sc-cookie" data-app="bmr" style="left:2%;top:5cqi;--size:46cqi;--num:12cqi;--turn:-10deg"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg><b>1,540</b><small>kcal a day</small></span>
+        <span class="sc-cookie" data-app="habitype" style="right:0;top:0;--size:38cqi;--num:15cqi;--turn:12deg"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg><b>21</b><small>days in a row</small></span>
+        <span class="sc-cookie" data-app="contagem" style="left:12%;top:54cqi;--size:34cqi;--num:15cqi;--turn:8deg"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg><b>5</b><small>days</small></span>
+        <span class="sc-cookie" data-app="sleep" style="right:6%;top:41cqi;--size:40cqi;--num:16cqi;--turn:-6deg"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg><b>8</b><small>hours of sleep</small></span>
+        <span class="sc-cookie sc-cookie-soft" data-app="led" style="left:50%;top:4cqi;--size:10cqi"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg></span>
+        <span class="sc-cookie sc-cookie-soft" data-app="weight" style="left:0;top:64cqi;--size:10cqi"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg></span>
+      </div>
+      </div>
+    </section>
 
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    © 2026 AppsSphere. All rights reserved.
-  </footer>
-
-  <script>
-
-    /*
-    ==========================================
-    ADD NEW APPS HERE
-    ==========================================
-    */
-
-    const apps = [
-
-      {
-        name: "Sleep Sounds",
-        description:
-          "Relaxing white noise, rain and ambient sounds for sleep, meditation and focus.",
-
-        image:
-          "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop",
-
-        playStore:
-          "https://play.google.com/",
-
-        appStore:
-          "https://www.apple.com/app-store/"
-      },
-
-      {
-        name: "Habit Tracker",
-        description:
-          "Build powerful routines, stay productive and track your daily habits with simplicity.",
-
-        image:
-          "https://images.unsplash.com/photo-1499750310107-5fef28a66643?q=80&w=1200&auto=format&fit=crop",
-
-        playStore:
-          "https://play.google.com/",
-
-        appStore:
-          "https://www.apple.com/app-store/"
-      },
-
-      {
-        name: "LED Scroller",
-        description:
-          "Create beautiful scrolling LED text banners for events, messages and entertainment.",
-
-        image:
-          "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop",
-
-        playStore:
-          "https://play.google.com/",
-
-        appStore:
-          "https://www.apple.com/app-store/"
-      }
-
-    ];
-
-
-    /*
-    ==========================================
-    RENDER APPS
-    ==========================================
-    */
-
-    const container = document.getElementById("appsContainer");
-
-    apps.forEach(app => {
-
-      const card = document.createElement("div");
-
-      card.className = "app-card";
-
-      card.innerHTML = `
-        <img
-          class="app-image"
-          src="${app.image}"
-          alt="${app.name}"
-        />
-
-        <div class="app-content">
-
-          <h3>${app.name}</h3>
-
-          <p>${app.description}</p>
-
-          <div class="store-buttons">
-
-            <a
-              href="${app.playStore}"
-              target="_blank"
-              class="btn btn-primary"
-            >
-              Google Play
-            </a>
-
-            <a
-              href="${app.appStore}"
-              target="_blank"
-              class="btn btn-secondary"
-            >
-              App Store
-            </a>
-
-          </div>
-
+    <section class="sec" id="apps">
+      <div class="wrap">
+        <div class="head"><div><span class="eyebrow">Catalog</span><h2 class="h2">Pick an app</h2></div>
+        <p class="lead muted">There are 9 apps on Google Play, and 6 of them are also on the App Store.</p></div>
+        <h3 class="area" id="health">Health and body</h3>
+        <div class="cards">
+        <article class="card" data-app="weight" data-card="weight">
+          <div class="card-head"><img class="icon" src="/assets/icons/weight.png" alt="" width="64" height="64"><div><h4>My Weight</h4><p>Weigh-ins, goals and profiles</p></div></div>
+          <ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A goal with a date to reach it</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>The trend without the daily ups and downs</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Weigh-in reminder</li></ul>
+          <div class="stores"><a class="sc-btn sc-btn-sm sc-btn-tonal" href="https://play.google.com/store/apps/details?id=br.com.appssphere.weight" target="_blank" rel="noopener" aria-label="My Weight on Google Play">Google Play<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a><a class="sc-btn sc-btn-sm sc-btn-tonal" href="https://apps.apple.com/app/id6753625147" target="_blank" rel="noopener" aria-label="My Weight on the App Store">App Store<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </article>
+        <article class="card" data-app="bodyfat" data-card="bodyfat">
+          <div class="card-head"><img class="icon" src="/assets/icons/bodyfat.png" alt="" width="64" height="64"><div><h4>AdipoMeter</h4><p>Body fat from skinfolds</p></div></div>
+          <ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>3, 4 and 7 skinfold protocols</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A report ready for your client</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Works with a regular caliper</li></ul>
+          <div class="stores"><a class="sc-btn sc-btn-sm sc-btn-tonal" href="https://play.google.com/store/apps/details?id=br.com.appssphere.adipometer" target="_blank" rel="noopener" aria-label="AdipoMeter on Google Play">Google Play<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </article>
+        <article class="card" data-app="bmi" data-card="bmi">
+          <div class="card-head"><img class="icon" src="/assets/icons/bmi.png" alt="" width="64" height="64"><div><h4>Easy BMI</h4><p>BMI for adults and children</p></div></div>
+          <ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>WHO growth charts for children</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A profile for everyone at home</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>What each range means</li></ul>
+          <div class="stores"><a class="sc-btn sc-btn-sm sc-btn-tonal" href="https://play.google.com/store/apps/details?id=br.com.appssphere.imc" target="_blank" rel="noopener" aria-label="Easy BMI on Google Play">Google Play<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a><a class="sc-btn sc-btn-sm sc-btn-tonal" href="https://apps.apple.com/app/id6753805757" target="_blank" rel="noopener" aria-label="Easy BMI on the App Store">App Store<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </article>
+        <article class="card" data-app="bmr" data-card="bmr">
+          <div class="card-head"><img class="icon" src="/assets/icons/bmr.png" alt="" width="64" height="64"><div><h4>BMR Calculator</h4><p>How many calories you burn</p></div></div>
+          <ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Three trusted formulas</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Burn based on your activity level</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Burn history</li></ul>
+          <div class="stores"><a class="sc-btn sc-btn-sm sc-btn-tonal" href="https://play.google.com/store/apps/details?id=br.com.appssphere.bmr" target="_blank" rel="noopener" aria-label="BMR Calculator on Google Play">Google Play<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a><a class="sc-btn sc-btn-sm sc-btn-tonal" href="https://apps.apple.com/app/id6753805979" target="_blank" rel="noopener" aria-label="BMR Calculator on the App Store">App Store<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </article>
+        <article class="card" data-app="lean" data-card="lean">
+          <div class="card-head"><img class="icon" src="/assets/icons/lean.png" alt="" width="64" height="64"><div><h4>Lean Mass Calculator</h4><p>Lean mass and index</p></div></div>
+          <ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Boer, James and Hume</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Lean body mass index</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A report for each client</li></ul>
+          <div class="stores"><a class="sc-btn sc-btn-sm sc-btn-tonal" href="https://play.google.com/store/apps/details?id=br.com.appssphere.lbmcalculator" target="_blank" rel="noopener" aria-label="Lean Mass Calculator on Google Play">Google Play<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a><a class="sc-btn sc-btn-sm sc-btn-tonal" href="https://apps.apple.com/app/id6753761892" target="_blank" rel="noopener" aria-label="Lean Mass Calculator on the App Store">App Store<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </article>
         </div>
-      `;
+        <h3 class="area" id="routine">Routine</h3>
+        <div class="cards">
+        <article class="card" data-app="habitype" data-card="habitype">
+          <div class="card-head"><img class="icon" src="/assets/icons/habitype.png" alt="" width="64" height="64"><div><h4>Habitype</h4><p>Habits and your year on a map</p></div></div>
+          <ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>The whole year on one map</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A reminder for each habit</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Streaks and stats</li></ul>
+          <div class="stores"><a class="sc-btn sc-btn-sm sc-btn-tonal" href="https://play.google.com/store/apps/details?id=br.com.appssphere.habitype" target="_blank" rel="noopener" aria-label="Habitype on Google Play">Google Play<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a><a class="sc-btn sc-btn-sm sc-btn-tonal" href="https://apps.apple.com/app/id6758620961" target="_blank" rel="noopener" aria-label="Habitype on the App Store">App Store<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </article>
+        <article class="card" data-app="contagem" data-card="contagem">
+          <div class="card-head"><img class="icon" src="/assets/icons/contagem.png" alt="" width="64" height="64"><div><h4>Birthday Countdown</h4><p>Birthdays and dates that matter</p></div></div>
+          <ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Countdown on the home screen widget</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Gift and message ideas</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A reminder before each date</li></ul>
+          <div class="stores"><a class="sc-btn sc-btn-sm sc-btn-tonal" href="https://play.google.com/store/apps/details?id=br.com.appssphere.countdown" target="_blank" rel="noopener" aria-label="Birthday Countdown on Google Play">Google Play<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </article>
+        </div>
+        <h3 class="area" id="utilities">Utilities</h3>
+        <div class="cards">
+        <article class="card" data-app="led" data-card="led">
+          <div class="card-head"><img class="icon" src="/assets/icons/led.png" alt="" width="64" height="64"><div><h4>LED Scroller</h4><p>An LED sign on your phone</p></div></div>
+          <ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Full-screen scrolling text</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>LED fonts and colors</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>For concerts, parties and airports</li></ul>
+          <div class="stores"><a class="sc-btn sc-btn-sm sc-btn-tonal" href="https://play.google.com/store/apps/details?id=br.com.appssphere.scroller" target="_blank" rel="noopener" aria-label="LED Scroller on Google Play">Google Play<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a><a class="sc-btn sc-btn-sm sc-btn-tonal" href="https://apps.apple.com/app/id6769768059" target="_blank" rel="noopener" aria-label="LED Scroller on the App Store">App Store<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </article>
+        <article class="card" data-app="sleep" data-card="sleep">
+          <div class="card-head"><img class="icon" src="/assets/icons/sleep.png" alt="" width="64" height="64"><div><h4>Sleep Sounds</h4><p>White noise and nature sounds</p></div></div>
+          <ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Mix rain, wind and fireplace</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A timer that turns itself off</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Works offline</li></ul>
+          <div class="stores"><a class="sc-btn sc-btn-sm sc-btn-tonal" href="https://play.google.com/store/apps/details?id=br.com.appssphere.whitenoise" target="_blank" rel="noopener" aria-label="Sleep Sounds on Google Play">Google Play<svg class="ic" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </article>
+        </div>
+      </div>
+    </section>
 
-      container.appendChild(card);
+    <section class="sec">
+      <div class="wrap">
+        <div class="head"><div><span class="eyebrow">Inside the apps</span><h2 class="h2">See them before you download.</h2></div>
+        <p class="lead muted">Screens from four of our apps.</p></div>
+        <div class="shots" tabindex="0" role="group" aria-label="Screens from four of our apps.">
+          <figure><img src="/assets/screens/en/contagem.jpg" alt="Screen from the Birthday Countdown app" width="640" height="1138" loading="lazy" decoding="async"><figcaption>Birthday Countdown</figcaption></figure>
+          <figure><img src="/assets/screens/en/weight.jpg" alt="Screen from the My Weight app" width="640" height="1138" loading="lazy" decoding="async"><figcaption>My Weight</figcaption></figure>
+          <figure><img src="/assets/screens/en/habitype.jpg" alt="Screen from the Habitype app" width="640" height="1138" loading="lazy" decoding="async"><figcaption>Habitype</figcaption></figure>
+          <figure><img src="/assets/screens/en/sleep.jpg" alt="Screen from the Sleep Sounds app" width="640" height="1138" loading="lazy" decoding="async"><figcaption>Sleep Sounds</figcaption></figure>
+        </div>
+      </div>
+    </section>
 
-    });
+    <section class="sec" id="how-it-works">
+      <div class="wrap"><div class="promise">
+        <div>
+          <span class="eyebrow">How it works</span>
+          <h2 class="h2">What you record stays on your phone.</h2>
+          <p class="lead">We have no server and no app asks for an account. Your records never go through us.</p>
+          <div class="actions"><a class="sc-btn sc-btn-on-hero" href="/privacy/">Read about privacy</a></div>
+        </div>
+        <ul>
+          <li><span class="sc-cookie sc-cookie-soft" aria-hidden="true"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg><svg class="ic" aria-hidden="true"><use href="#i-person"/></svg></span><div><h3>No account</h3><p>Open it and use it. Nobody asks for an email or a password.</p></div></li>
+          <li><span class="sc-cookie sc-cookie-soft" aria-hidden="true"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg><svg class="ic" aria-hidden="true"><use href="#i-offline"/></svg></span><div><h3>Works offline</h3><p>On a plane, on the road or with no signal, your records are still at hand.</p></div></li>
+          <li><span class="sc-cookie sc-cookie-soft" aria-hidden="true"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg></span><div><h3>Free to start</h3><p>Download and use them for free, with ads. Premium removes the ads.</p></div></li>
+          <li><span class="sc-cookie sc-cookie-soft" aria-hidden="true"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg><svg class="ic" aria-hidden="true"><use href="#i-language"/></svg></span><div><h3>In your phone's language</h3><p>Every app is available in at least 17 languages.</p></div></li>
+        </ul>
+      </div></div>
+    </section>
 
-  </script>
+    <section class="sec" id="coming-soon">
+      <div class="wrap">
+        <div class="head"><div><span class="eyebrow">Coming soon</span><h2 class="h2">More apps joining the family.</h2></div>
+        <p class="lead muted">They are built on a shared base, Sphere Core. That is why they arrive with file backup, a trash, reminders and dark mode.</p></div>
+        <div class="cards">
+        <article class="soon" data-app="pet" data-card="pet">
+          <div class="soon-art"><span class="sc-cookie sc-cookie-soft" aria-hidden="true"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg><b>2</b><small>pets</small></span><img class="icon" src="/assets/icons/pet.png" alt="" width="64" height="64"></div>
+          <div class="soon-text"><h3>Kuido</h3><p>Your pet's vaccines and care, on time</p><p class="when"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>Coming soon to Google Play</p></div>
+        </article>
+        <article class="soon" data-app="lista" data-card="lista">
+          <div class="soon-art"><span class="sc-cookie sc-cookie-soft" aria-hidden="true"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg><b>12</b><small>items</small></span><img class="icon" src="/assets/icons/lista.png" alt="" width="64" height="64"></div>
+          <div class="soon-text"><h3>Shopping List</h3><p>Grocery lists with prices and a running total</p><p class="when"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>Coming soon to Google Play</p></div>
+        </article>
+        <article class="soon" data-app="combinado" data-card="combinado">
+          <div class="soon-art"><span class="sc-cookie sc-cookie-soft" aria-hidden="true"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg><b>48</b><small>estimates</small></span><img class="icon" src="/assets/icons/combinado.png" alt="" width="64" height="64"></div>
+          <div class="soon-text"><h3>Combinado</h3><p>Estimates and clients for people who do services</p><p class="when"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>Coming soon to Google Play</p></div>
+        </article>
+        <article class="soon" data-app="vehicle" data-card="vehicle">
+          <div class="soon-art"><span class="sc-cookie sc-cookie-soft" aria-hidden="true"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg><b>2</b><small>vehicles</small></span><img class="icon" src="/assets/icons/vehicle.png" alt="" width="64" height="64"></div>
+          <div class="soon-text"><h3>AutoGerente</h3><p>Your car's fill-ups and maintenance</p><p class="when"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>Coming soon to Google Play</p></div>
+        </article>
+        </div>
+      </div>
+    </section>
 
+    <section class="sec faq" id="faq">
+      <div class="wrap">
+        <div><h2 class="h2">Frequently asked questions</h2>
+        <p class="lead muted">Didn't find your question? Write to <a class="mail link" href="mailto:apps.sphere.25@gmail.com">apps.sphere.25@gmail.com</a></p></div>
+        <div>
+          <details open><summary>Do I need to create an account?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>No. The apps work without an account or login.</p></details>
+          <details><summary>Do they work offline?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Yes. Only ads and purchases need a connection. Everything else stays the same.</p></details>
+          <details><summary>Are they available for iPhone?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>These are already on the App Store: My Weight, Easy BMI, BMR Calculator, Lean Mass Calculator, Habitype, and LED Scroller. For now, the others are only on Google Play.</p></details>
+          <details><summary>What is free and what is Premium?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>You can download and use every app for free, with ads. Premium removes the ads and, in some apps, unlocks extra features. You see the price before you confirm the purchase.</p></details>
+          <details><summary>How do I move my data to another phone?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>It depends on the app. My Weight, AdipoMeter, Lean Mass Calculator, and Birthday Countdown save a backup file that you open on the new phone. In Habitype, backup is part of Premium. Your subscription comes back through your store account.</p></details>
+          <details><summary>Which languages are the apps in?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>The apps follow your phone's language. They all have at least 17 languages, including English, Portuguese and Spanish.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec closing">
+      <div class="wrap">
+        <div class="row"><img class="icon" src="/assets/icons/weight.png" alt="" width="56" height="56"><img class="icon" src="/assets/icons/habitype.png" alt="" width="56" height="56"><img class="icon" src="/assets/icons/contagem.png" alt="" width="56" height="56"><img class="icon" src="/assets/icons/led.png" alt="" width="56" height="56"><img class="icon" src="/assets/icons/sleep.png" alt="" width="56" height="56"></div>
+        <h2 class="h2">Pick an app and start now.</h2>
+        <p class="lead muted">No account, no internet needed, and free to start.</p>
+        <div class="actions">
+          <a class="sc-btn" href="https://play.google.com/store/apps/developer?id=AppsSphere" target="_blank" rel="noopener">Google Play</a>
+          <a class="sc-btn sc-btn-tonal" href="https://apps.apple.com/developer/id1843422364" target="_blank" rel="noopener">App Store</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div><span class="brand"><span class="sc-cookie" aria-hidden="true"><svg class="shape" aria-hidden="true"><use href="#cookie"/></svg><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></span>Apps Sphere</span><p class="muted">Simple apps for everyday life. What you record stays on your phone.</p></div>
+      <nav aria-label="Apps"><span class="eyebrow">Apps</span>
+        <a class="link" href="#health">Health and body</a>
+        <a class="link" href="#routine">Routine</a>
+        <a class="link" href="#utilities">Utilities</a>
+      </nav>
+      <nav aria-label="Help"><span class="eyebrow">Help</span>
+        <a class="link" href="#faq">Frequently asked questions</a>
+        <a class="link" href="mailto:apps.sphere.25@gmail.com">Contact us</a>
+      </nav>
+      <nav aria-label="Legal"><span class="eyebrow">Legal</span>
+        <a class="link" href="/privacy/">Privacy policy</a>
+        <a class="link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of use</a>
+      </nav>
+    </div>
+    <div class="wrap small muted"><span>© 2026 Apps Sphere</span><span>Google Play is a trademark of Google LLC. App Store is a trademark of Apple Inc.</span></div>
+  </footer>
 </body>
 </html>

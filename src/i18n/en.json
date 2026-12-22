@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "title": "Apps Sphere: simple apps for your health and routine",
+    "description": "Android and iPhone apps that work offline and without an account. What you record stays on your phone, and you can start for free."
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "sections": "Sections",
+    "menu": "Menu",
+    "apps": "Apps",
+    "soon": "Coming soon",
+    "how": "How it works",
+    "faq": "Questions",
+    "cta": "See the apps",
+    "otherLang": "Português",
+    "home": "Apps Sphere, home page"
+  },
+  "hero": {
+    "eyebrow": "For Android and iPhone",
+    "title": "Simple apps for your health and routine.",
+    "text": "They all work offline and without an account. What you record stays on your phone, and you can start for free.",
+    "art": "Sample numbers from the apps: 1,540 kcal a day, 21 days in a row, 5 days to go and 8 hours of sleep",
+    "kcalNumber": "1,540",
+    "kcal": "kcal a day",
+    "streak": "days in a row",
+    "days": "days",
+    "sleep": "hours of sleep"
+  },
+  "chips": {
+    "free": "Free to start",
+    "account": "No account",
+    "offline": "Works offline"
+  },
+  "apps": {
+    "eyebrow": "Catalog",
+    "title": "Pick an app",
+    "text": "There are {play} apps on Google Play, and {ios} of them are also on the App Store.",
+    "health": "Health and body",
+    "routine": "Routine",
+    "utilities": "Utilities",
+    "onPlay": "{name} on Google Play",
+    "onApple": "{name} on the App Store"
+  },
+  "screens": {
+    "eyebrow": "Inside the apps",
+    "title": "See them before you download.",
+    "text": "Screens from four of our apps.",
+    "alt": "Screen from the {name} app"
+  },
+  "how": {
+    "eyebrow": "How it works",
+    "title": "What you record stays on your phone.",
+    "text": "We have no server and no app asks for an account. Your records never go through us.",
+    "cta": "Read about privacy",
+    "accountTitle": "No account",
+    "accountText": "Open it and use it. Nobody asks for an email or a password.",
+    "offlineTitle": "Works offline",
+    "offlineText": "On a plane, on the road or with no signal, your records are still at hand.",
+    "freeTitle": "Free to start",
+    "freeText": "Download and use them for free, with ads. Premium removes the ads.",
+    "languageTitle": "In your phone's language",
+    "languageText": "Every app is available in at least 17 languages."
+  },
+  "soon": {
+    "eyebrow": "Coming soon",
+    "title": "More apps joining the family.",
+    "text": "They are built on a shared base, Sphere Core. That is why they arrive with file backup, a trash, reminders and dark mode.",
+    "store": "Coming soon to Google Play"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "text": "Didn't find your question? Write to",
+    "accountQ": "Do I need to create an account?",
+    "accountA": "No. The apps work without an account or login.",
+    "offlineQ": "Do they work offline?",
+    "offlineA": "Yes. Only ads and purchases need a connection. Everything else stays the same.",
+    "iphoneQ": "Are they available for iPhone?",
+    "iphoneA": "These are already on the App Store: {iosApps}. For now, the others are only on Google Play.",
+    "premiumQ": "What is free and what is Premium?",
+    "premiumA": "You can download and use every app for free, with ads. Premium removes the ads and, in some apps, unlocks extra features. You see the price before you confirm the purchase.",
+    "backupQ": "How do I move my data to another phone?",
+    "backupA": "It depends on the app. {backupFree} save a backup file that you open on the new phone. In {backupPremium}, backup is part of Premium. Your subscription comes back through your store account.",
+    "languageQ": "Which languages are the apps in?",
+    "languageA": "The apps follow your phone's language. They all have at least 17 languages, including English, Portuguese and Spanish."
+  },
+  "closing": {
+    "title": "Pick an app and start now.",
+    "text": "No account, no internet needed, and free to start."
+  },
+  "footer": {
+    "text": "Simple apps for everyday life. What you record stays on your phone.",
+    "apps": "Apps",
+    "help": "Help",
+    "legal": "Legal",
+    "faq": "Frequently asked questions",
+    "contact": "Contact us",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use",
+    "marks": "Google Play is a trademark of Google LLC. App Store is a trademark of Apple Inc."
+  },
+  "privacy": {
+    "metaTitle": "Privacy · Apps Sphere",
+    "metaDescription": "What stays on your phone, what ads collect, and the privacy policy of each Apps Sphere app.",
+    "updated": "Updated December 22, 2026",
+    "title": "Privacy",
+    "text": "A summary of what applies to the apps and to this site. Each app's policy has the details, and it is the one that applies to that app.",
+    "dataTitle": "What you record",
+    "dataText": "It is stored on your phone. We have no server and never receive a copy of your records. If you save a backup or share a file, you choose where it goes.",
+    "adsTitle": "Ads",
+    "adsText": "The free version shows ads from Google AdMob. To serve and measure ads, Google may collect the advertising ID, the IP address and interactions with the ad. Premium removes the ads.",
+    "adsLink": "How Google uses this data",
+    "buyTitle": "Purchases",
+    "buyText": "Google Play and the App Store handle the payment. We never receive your card details.",
+    "siteTitle": "This site",
+    "siteText": "It uses no cookies, visit counters or scripts from other companies. It is hosted on GitHub Pages, which logs visitors' IP addresses for security.",
+    "listTitle": "Each app's policy",
+    "listText": "The text opens on GitHub, where we publish the policies.",
+    "open": "{name} privacy policy",
+    "contactTitle": "Questions or requests about your data",
+    "contactText": "Write to",
+    "back": "Back to home"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The address changed or does not exist."
+  }
+}
