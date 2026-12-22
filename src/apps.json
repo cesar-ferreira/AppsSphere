@@ -23,18 +23,6 @@
       "pitch": {
         "en": "Weigh-ins, goals and profiles",
         "pt": "Pesagens, meta e perfis"
-      },
-      "benefits": {
-        "en": [
-          "A goal with a date to reach it",
-          "The trend without the daily ups and downs",
-          "Weigh-in reminder"
-        ],
-        "pt": [
-          "Meta com data para chegar",
-          "Tendência sem o sobe e desce do dia",
-          "Lembrete da pesagem"
-        ]
       }
     },
     {
@@ -53,18 +41,6 @@
       "pitch": {
         "en": "Body fat from skinfolds",
         "pt": "Gordura corporal por dobras"
-      },
-      "benefits": {
-        "en": [
-          "3, 4 and 7 skinfold protocols",
-          "A report ready for your client",
-          "Works with a regular caliper"
-        ],
-        "pt": [
-          "Protocolos de 3, 4 e 7 dobras",
-          "Relatório pronto para o paciente",
-          "Funciona com adipômetro comum"
-        ]
       }
     },
     {
@@ -84,18 +60,6 @@
       "pitch": {
         "en": "BMI for adults and children",
         "pt": "IMC para adultos e crianças"
-      },
-      "benefits": {
-        "en": [
-          "WHO growth charts for children",
-          "A profile for everyone at home",
-          "What each range means"
-        ],
-        "pt": [
-          "Curvas da OMS para crianças",
-          "Um perfil para cada pessoa da casa",
-          "O que cada faixa quer dizer"
-        ]
       }
     },
     {
@@ -115,18 +79,6 @@
       "pitch": {
         "en": "How many calories you burn",
         "pt": "Quantas calorias você gasta"
-      },
-      "benefits": {
-        "en": [
-          "Three trusted formulas",
-          "Burn based on your activity level",
-          "Burn history"
-        ],
-        "pt": [
-          "Três fórmulas reconhecidas",
-          "Gasto com o seu nível de atividade",
-          "Histórico do gasto"
-        ]
       }
     },
     {
@@ -146,18 +98,6 @@
       "pitch": {
         "en": "Lean mass and index",
         "pt": "Massa magra e índice"
-      },
-      "benefits": {
-        "en": [
-          "Boer, James and Hume",
-          "Lean body mass index",
-          "A report for each client"
-        ],
-        "pt": [
-          "Boer, James e Hume",
-          "Índice de massa magra",
-          "Relatório por paciente"
-        ]
       }
     },
     {
@@ -177,18 +117,6 @@
       "pitch": {
         "en": "Habits and your year on a map",
         "pt": "Hábitos e o ano num mapa"
-      },
-      "benefits": {
-        "en": [
-          "The whole year on one map",
-          "A reminder for each habit",
-          "Streaks and stats"
-        ],
-        "pt": [
-          "O ano inteiro num mapa",
-          "Lembrete para cada hábito",
-          "Sequências e estatísticas"
-        ]
       }
     },
     {
@@ -207,18 +135,6 @@
       "pitch": {
         "en": "Birthdays and dates that matter",
         "pt": "Aniversários e datas que importam"
-      },
-      "benefits": {
-        "en": [
-          "Countdown on the home screen widget",
-          "Gift and message ideas",
-          "A reminder before each date"
-        ],
-        "pt": [
-          "Contagem regressiva no widget",
-          "Ideias de presente e de mensagem",
-          "Aviso antes de cada data"
-        ]
       }
     },
     {
@@ -238,18 +154,6 @@
       "pitch": {
         "en": "An LED sign on your phone",
         "pt": "Letreiro de LED no celular"
-      },
-      "benefits": {
-        "en": [
-          "Full-screen scrolling text",
-          "LED fonts and colors",
-          "For concerts, parties and airports"
-        ],
-        "pt": [
-          "Texto rolando em tela cheia",
-          "Fontes e cores de LED",
-          "Para shows, festas e aeroporto"
-        ]
       }
     },
     {
@@ -268,18 +172,6 @@
       "pitch": {
         "en": "White noise and nature sounds",
         "pt": "Ruído branco e sons da natureza"
-      },
-      "benefits": {
-        "en": [
-          "Mix rain, wind and fireplace",
-          "A timer that turns itself off",
-          "Works offline"
-        ],
-        "pt": [
-          "Misture chuva, vento e lareira",
-          "Timer que desliga sozinho",
-          "Funciona sem internet"
-        ]
       }
     },
     {

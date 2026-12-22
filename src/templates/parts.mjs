@@ -7,6 +7,8 @@ const ICONS = {
   globe: GLOBE,
   check: 'M5 12.5l4.5 4.5L19 7',
   down: 'M12 5v14M6 13l6 6 6-6',
+  back: 'M19 12H5M11 6l-6 6 6 6',
+  go: 'M5 12h14M13 6l6 6-6 6',
   out: 'M7 17L17 7M9 7h8v8',
   plus: 'M12 5v14M5 12h14',
   menu: 'M4 7h16M4 12h16M4 17h16',
@@ -35,7 +37,18 @@ export const external = 'target="_blank" rel="noopener"';
 export const playUrl = (app) => `https://play.google.com/store/apps/details?id=${app.play}`;
 export const appleUrl = (app) => `https://apps.apple.com/app/id${app.ios}`;
 
-const brandInner = `<span class="sc-cookie" aria-hidden="true">${shape}${icon('globe')}</span>Apps Sphere`;
+/** Botões das lojas em que o app está. */
+export const storeLinks = (app, { t, lang }, classes = '') => [[playUrl(app), 'Google Play', t.apps.onPlay], app.ios && [appleUrl(app), 'App Store', t.apps.onApple]]
+  .filter(Boolean)
+  .map(([url, label, title]) => `<a class="sc-btn${classes}" href="${url}" ${external} aria-label="${esc(fill(title, { name: app.name[lang] }))}">${label}${icon('out')}</a>`)
+  .join('');
+
+/** Imagens das lojas, copiadas por tool/screens.mjs. */
+export const appShot = (app, lang, number, alt, lazy = true) =>
+  `<img src="/assets/screens/${lang}/${app.id}/${number}.jpg" alt="${esc(alt)}" width="540" height="960"${lazy ? ' loading="lazy"' : ''} decoding="async">`;
+export const appCover = (app, lang) => `/assets/screens/${lang}/${app.id}/cover.jpg`;
+
+const brandInner = `<span class="sc-cookie" data-app="core" aria-hidden="true">${shape}${icon('globe')}</span>Apps Sphere`;
 
 const sprite = (markup) => {
   const used = Object.entries(ICONS).filter(([name]) => markup.includes(`#i-${name}"`));
@@ -81,9 +94,11 @@ const footer = (ctx) => {
   </footer>`;
 };
 
-/** Página inteira: cabeçalho do documento, sprite de ícones, topo, conteúdo e rodapé. */
-export const layout = (ctx, { title, description, body, jsonLd, indexed = true }) => {
-  const { lang, urls, page, site, themeColor } = ctx;
+/** Página inteira: cabeçalho do documento, sprite de ícones, topo, conteúdo e rodapé. Com `app`, usa as cores dele. */
+export const layout = (ctx, { title, description, body, jsonLd, app, image, indexed = true }) => {
+  const { lang, urls, page, site } = ctx;
+  const themeColor = ctx.themeColor(app?.id ?? 'core');
+  const cover = image ?? { url: `/assets/og-${lang}.png`, width: 1200, height: 630 };
   const url = (code) => `${site.url}${urls[page][code]}`;
   const content = `<a class="skip" href="#content">${esc(ctx.t.nav.skip)}</a>
   ${header(ctx)}
@@ -102,9 +117,9 @@ ${body}
   <meta property="og:description" content="${esc(description)}">
   <meta property="og:url" content="${url(lang)}">
   <meta property="og:locale" content="${lang === 'pt' ? 'pt_BR' : 'en_US'}">
-  <meta property="og:image" content="${site.url}/assets/og-${lang}.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image" content="${site.url}${cover.url}">
+  <meta property="og:image:width" content="${cover.width}">
+  <meta property="og:image:height" content="${cover.height}">
   <meta name="twitter:card" content="summary_large_image">` : '\n  <meta name="robots" content="noindex">';
   return `<!DOCTYPE html>
 <html lang="${htmlLang(lang)}">
@@ -122,7 +137,7 @@ ${body}
   <link rel="stylesheet" href="/assets/site.css">${jsonLd ? `
   <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
-<body>
+<body${app ? ` data-app="${app.id}"` : ''}>
   ${sprite(content)}
   ${content}
 </body>

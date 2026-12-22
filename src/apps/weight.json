@@ -1,0 +1,147 @@
+{
+  "slug": {
+    "en": "my-weight",
+    "pt": "meu-peso"
+  },
+  "images": "weight-tracker",
+  "en": {
+    "tagline": "Weight tracker with a goal, history and charts",
+    "intro": "Log each weigh-in, set a goal weight and follow your progress with your full history, charts by period and your BMI on every weigh-in.",
+    "benefits": [
+      "A goal weight and your progress to it",
+      "Each weigh-in compared with the last",
+      "A profile for each person"
+    ],
+    "sections": [
+      {
+        "title": "Goal and progress",
+        "items": [
+          "A goal weight for each profile, to lose or to gain weight",
+          "Initial weight, current weight and how far the goal is"
+        ]
+      },
+      {
+        "title": "History",
+        "items": [
+          "Every weigh-in saved with its date and time",
+          "Compared with the previous one: gained, lost or no change",
+          "Weight, height and date can be corrected or deleted"
+        ]
+      },
+      {
+        "title": "Charts",
+        "items": [
+          "BMI for the current month, 3, 6, 12 or 24 months, or from the beginning",
+          "Tap a point to see that day’s weight and the change"
+        ]
+      },
+      {
+        "title": "BMI on every weigh-in",
+        "items": [
+          "WHO classification for adults, from thinness to obesity",
+          "Up to 10 years old, classification by age and sex"
+        ]
+      },
+      {
+        "title": "A profile for each person",
+        "items": [
+          "Each person with their own goal and history",
+          "Find a profile by name"
+        ]
+      },
+      {
+        "title": "Units and backup",
+        "items": [
+          "Weight in kg, lb or st; height in cm or ft and in",
+          "Export, import and share your data in a single file"
+        ]
+      }
+    ],
+    "shots": [
+      "Track your weight toward your goal",
+      "Each weigh-in, compared",
+      "Spot your trend",
+      "Your BMI with every weigh-in",
+      "A profile for everyone",
+      "Your history, backed up"
+    ],
+    "free": "The free plan has ads and one profile. Some features, such as changing the chart period or exporting a backup, ask you to watch a short video.",
+    "premium": [
+      "No ads or videos",
+      "Unlimited profiles",
+      "Switch the chart period and the adult or child calculation freely",
+      "Backups without watching videos"
+    ],
+    "note": "BMI is an estimate and does not replace an evaluation by a doctor or nutritionist."
+  },
+  "pt": {
+    "tagline": "Controle de peso com meta, histórico e gráficos",
+    "intro": "Registre cada pesagem, defina um peso-meta e acompanhe o progresso com histórico completo, gráficos por período e o IMC de cada pesagem.",
+    "benefits": [
+      "Peso-meta e progresso até ele",
+      "Cada pesagem comparada com a anterior",
+      "Um perfil para cada pessoa"
+    ],
+    "sections": [
+      {
+        "title": "Meta e progresso",
+        "items": [
+          "Peso-meta em cada perfil, para perder ou para ganhar peso",
+          "Peso inicial, peso atual e quanto falta para a meta"
+        ]
+      },
+      {
+        "title": "Histórico",
+        "items": [
+          "Cada pesagem salva com data e hora",
+          "Comparação com a anterior: ganhou, perdeu ou sem mudança",
+          "Peso, altura e data podem ser corrigidos ou apagados"
+        ]
+      },
+      {
+        "title": "Gráficos",
+        "items": [
+          "IMC do mês atual, de 3, 6, 12 ou 24 meses, ou desde o início",
+          "Toque em um ponto para ver o peso do dia e a variação"
+        ]
+      },
+      {
+        "title": "IMC a cada pesagem",
+        "items": [
+          "Classificação da OMS para adultos, da magreza à obesidade",
+          "Até 10 anos, classificação por idade e sexo"
+        ]
+      },
+      {
+        "title": "Um perfil para cada pessoa",
+        "items": [
+          "Cada pessoa com a sua meta e o seu histórico",
+          "Busca de perfil pelo nome"
+        ]
+      },
+      {
+        "title": "Unidades e backup",
+        "items": [
+          "Peso em kg, lb ou st; altura em cm ou ft e in",
+          "Exporte, importe e compartilhe seus dados em um só arquivo"
+        ]
+      }
+    ],
+    "shots": [
+      "Acompanhe seu peso rumo à meta",
+      "Cada pesagem, comparada",
+      "Veja sua tendência",
+      "Seu IMC a cada pesagem",
+      "Um perfil para cada pessoa",
+      "Seu histórico, com backup"
+    ],
+    "free": "O plano grátis tem anúncios e um perfil. Alguns recursos, como trocar o período do gráfico ou exportar um backup, pedem que você assista a um vídeo curto.",
+    "premium": [
+      "Sem anúncios nem vídeos",
+      "Perfis ilimitados",
+      "Troca livre do período do gráfico e do cálculo de adulto ou criança",
+      "Backup sem assistir a vídeos"
+    ],
+    "note": "O IMC é uma estimativa e não substitui a avaliação de um médico ou nutricionista."
+  }
+}

@@ -44,8 +44,18 @@
   "screens": {
     "eyebrow": "Inside the apps",
     "title": "See them before you download.",
-    "text": "Screens from four of our apps.",
-    "alt": "Screen from the {name} app"
+    "text": "Screens from four of our apps."
+  },
+  "app": {
+    "all": "All apps",
+    "features": "What you can do",
+    "screens": "Screens from the app",
+    "shot": "Screen from the {name} app: {caption}",
+    "plans": "Free and Premium",
+    "free": "Free",
+    "price": "You see the price in the app before you confirm the purchase.",
+    "data": "No account: what you record stays on your phone.",
+    "others": "See our other apps"
   },
   "how": {
     "eyebrow": "How it works",

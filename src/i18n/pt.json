@@ -44,8 +44,18 @@
   "screens": {
     "eyebrow": "Por dentro",
     "title": "Veja antes de baixar.",
-    "text": "Telas de quatro apps da família.",
-    "alt": "Tela do app {name}"
+    "text": "Telas de quatro apps da família."
+  },
+  "app": {
+    "all": "Todos os apps",
+    "features": "O que dá para fazer",
+    "screens": "Telas do app",
+    "shot": "Tela do app {name}: {caption}",
+    "plans": "Grátis e Premium",
+    "free": "Grátis",
+    "price": "O preço aparece no app, antes de você confirmar a compra.",
+    "data": "Sem conta: o que você registra fica no seu celular.",
+    "others": "Conheça os outros apps"
   },
   "how": {
     "eyebrow": "Como funciona",

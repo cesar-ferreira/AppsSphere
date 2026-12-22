@@ -11,6 +11,96 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/"/>
   </url>
   <url>
+    <loc>https://appssphere.com.br/apps/my-weight/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/my-weight/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/meu-peso/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/pt/apps/meu-peso/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/my-weight/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/meu-peso/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/apps/body-fat/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/body-fat/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/gordura-corporal/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/pt/apps/gordura-corporal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/body-fat/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/gordura-corporal/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/apps/bmi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/bmi/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/imc/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/pt/apps/imc/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/bmi/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/imc/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/apps/bmr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/bmr/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/tmb/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/pt/apps/tmb/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/bmr/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/tmb/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/apps/lean-mass/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/lean-mass/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/massa-magra/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/pt/apps/massa-magra/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/lean-mass/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/massa-magra/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/apps/habitype/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/habitype/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/habitype/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/pt/apps/habitype/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/habitype/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/habitype/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/apps/birthday-countdown/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/birthday-countdown/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/contagem-de-aniversarios/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/pt/apps/contagem-de-aniversarios/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/birthday-countdown/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/contagem-de-aniversarios/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/apps/led-scroller/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/led-scroller/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/led-scroller/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/pt/apps/led-scroller/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/led-scroller/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/led-scroller/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/apps/sleep-sounds/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/sleep-sounds/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/sons-para-dormir/"/>
+  </url>
+  <url>
+    <loc>https://appssphere.com.br/pt/apps/sons-para-dormir/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/apps/sleep-sounds/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/apps/sons-para-dormir/"/>
+  </url>
+  <url>
     <loc>https://appssphere.com.br/privacy/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://appssphere.com.br/privacy/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://appssphere.com.br/pt/privacidade/"/>

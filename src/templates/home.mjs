@@ -1,4 +1,4 @@
-import { appIcon, appleUrl, esc, external, fill, htmlLang, icon, layout, playUrl, shape } from './parts.mjs';
+import { appIcon, appShot, esc, external, fill, htmlLang, icon, layout, shape, storeLinks } from './parts.mjs';
 
 const AREAS = ['health', 'routine', 'utilities'];
 const QUESTIONS = ['account', 'offline', 'iphone', 'premium', 'backup', 'language'];
@@ -19,14 +19,12 @@ const heroArt = (t) => {
       </div>`;
 };
 
-const publishedCard = (app, { t, lang }) => {
-  const name = app.name[lang];
-  const store = (url, label, title) =>
-    `<a class="sc-btn sc-btn-sm sc-btn-tonal" href="${url}" ${external} aria-label="${esc(fill(title, { name }))}">${label}${icon('out')}</a>`;
+const publishedCard = (app, ctx) => {
+  const { lang, urls } = ctx;
   return `<article class="card" data-app="${app.id}" data-card="${app.id}">
-          <div class="card-head">${appIcon(app)}<div><h4>${esc(name)}</h4><p>${esc(app.pitch[lang])}</p></div></div>
-          <ul>${app.benefits[lang].map((benefit) => `<li>${icon('check')}${esc(benefit)}</li>`).join('')}</ul>
-          <div class="stores">${store(playUrl(app), 'Google Play', t.apps.onPlay)}${app.ios ? store(appleUrl(app), 'App Store', t.apps.onApple) : ''}</div>
+          <a class="card-head" href="${urls[`app-${app.id}`][lang]}">${appIcon(app)}<div><h4>${esc(app.name[lang])}</h4><p>${esc(app.pitch[lang])}</p></div>${icon('go')}</a>
+          <ul>${app.page[lang].benefits.map((benefit) => `<li>${icon('check')}${esc(benefit)}</li>`).join('')}</ul>
+          <div class="stores">${storeLinks(app, ctx, ' sc-btn-sm sc-btn-tonal')}</div>
         </article>`;
 };
 
@@ -58,7 +56,7 @@ export const home = (ctx) => {
         <div class="cards">
         ${published.filter((app) => app.area === key).map((app) => publishedCard(app, ctx)).join('\n        ')}
         </div>`;
-  const shot = (app) => `<figure><img src="/assets/screens/${lang}/${app.id}.jpg" alt="${esc(fill(t.screens.alt, { name: app.name[lang] }))}" width="640" height="1138" loading="lazy" decoding="async"><figcaption>${esc(app.name[lang])}</figcaption></figure>`;
+  const shot = (app) => `<figure>${appShot(app, lang, 1, fill(t.app.shot, { name: app.name[lang], caption: app.page[lang].shots[0] }))}<figcaption><a class="link" href="${urls[`app-${app.id}`][lang]}">${esc(app.name[lang])}</a></figcaption></figure>`;
   const promise = ([name, key]) => `<li><span class="sc-cookie sc-cookie-soft" aria-hidden="true">${shape}${icon(name)}</span><div><h3>${esc(t.how[`${key}Title`])}</h3><p>${esc(t.how[`${key}Text`])}</p></div></li>`;
   const question = (key, index) => `<details${index === 0 ? ' open' : ''}><summary>${esc(t.faq[`${key}Q`])}${icon('plus')}</summary><p>${esc(fill(t.faq[`${key}A`], values))}</p></details>`;
 

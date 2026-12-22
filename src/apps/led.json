@@ -1,0 +1,121 @@
+{
+  "slug": {
+    "en": "led-scroller",
+    "pt": "led-scroller"
+  },
+  "images": "led-scroller",
+  "en": {
+    "tagline": "An LED sign on your phone screen",
+    "intro": "Type a message, choose a font and colors and show it full screen, scrolling or still. For concerts, games, parties and airport pickups.",
+    "benefits": [
+      "Full-screen scrolling text",
+      "15 fonts and any color you want",
+      "For concerts, parties and airports"
+    ],
+    "sections": [
+      {
+        "title": "Type it and show it",
+        "items": [
+          "Any message, emoji included",
+          "One tap and it fills the screen in landscape",
+          "Full brightness and a screen that stays on while you show it"
+        ]
+      },
+      {
+        "title": "Fonts and colors",
+        "items": [
+          "15 LED-style fonts, from pixel to neon",
+          "Text and background colors, with a ready-made palette",
+          "Text size with a live preview"
+        ]
+      },
+      {
+        "title": "Motion and effects",
+        "items": [
+          "Scroll in any direction or hold it still",
+          "Speed from 1 to 10",
+          "Slow, normal or fast blinking"
+        ]
+      },
+      {
+        "title": "Templates and saved banners",
+        "items": [
+          "8 ready-made templates, such as birthday, love and your team",
+          "Save your banners and show them again with one tap"
+        ]
+      }
+    ],
+    "shots": [
+      "Your phone, now an LED sign",
+      "Type it. Show it.",
+      "15 LED fonts and endless colors",
+      "Scroll it or hold it still",
+      "Ready for any moment",
+      "Max brightness and a screen that stays on"
+    ],
+    "free": "The free plan has ads and 3 of the 8 templates. Saving a new banner or using a custom color asks you to watch a short video.",
+    "premium": [
+      "No ads or videos",
+      "The 5 Premium templates",
+      "Unlimited custom colors",
+      "Unlimited saved banners"
+    ]
+  },
+  "pt": {
+    "tagline": "Letreiro de LED na tela do celular",
+    "intro": "Digite a mensagem, escolha a fonte e as cores e mostre em tela cheia, rolando ou parada. Para shows, jogos, festas e chegadas no aeroporto.",
+    "benefits": [
+      "Texto rolando em tela cheia",
+      "15 fontes e as cores que quiser",
+      "Para shows, festas e aeroporto"
+    ],
+    "sections": [
+      {
+        "title": "Digite e mostre",
+        "items": [
+          "Qualquer mensagem, com emoji",
+          "Um toque e ela ocupa a tela inteira na horizontal",
+          "Brilho no máximo e tela sempre acesa enquanto você mostra"
+        ]
+      },
+      {
+        "title": "Fontes e cores",
+        "items": [
+          "15 fontes no estilo LED, do pixel ao neon",
+          "Cor do texto e do fundo, com paleta pronta",
+          "Tamanho do texto com prévia na hora"
+        ]
+      },
+      {
+        "title": "Movimento e efeitos",
+        "items": [
+          "Role para qualquer lado ou deixe parado",
+          "Velocidade de 1 a 10",
+          "Piscar lento, normal ou rápido"
+        ]
+      },
+      {
+        "title": "Modelos e letreiros salvos",
+        "items": [
+          "8 modelos prontos, como aniversário, amor e torcida",
+          "Salve seus letreiros e mostre de novo com um toque"
+        ]
+      }
+    ],
+    "shots": [
+      "Seu celular, agora um letreiro de LED",
+      "Digite. Mostre.",
+      "15 fontes de LED e cores sem fim",
+      "Faça rolar ou deixe parado",
+      "Pronto para qualquer momento",
+      "Brilho máximo e tela sempre acesa"
+    ],
+    "free": "O plano grátis tem anúncios e 3 dos 8 modelos. Salvar um letreiro novo ou usar uma cor personalizada pede que você assista a um vídeo curto.",
+    "premium": [
+      "Sem anúncios nem vídeos",
+      "Os 5 modelos Premium",
+      "Cores personalizadas sem limite",
+      "Letreiros salvos sem limite"
+    ]
+  }
+}

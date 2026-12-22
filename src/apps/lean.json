@@ -1,0 +1,121 @@
+{
+  "slug": {
+    "en": "lean-mass",
+    "pt": "massa-magra"
+  },
+  "images": "lean-mass",
+  "en": {
+    "tagline": "Lean body mass and FFMI calculator",
+    "intro": "Estimate your lean body mass with the Boer, James or Hume formula and see mass, percentage and index in one result, with a history for each patient.",
+    "benefits": [
+      "Boer, James and Hume formulas",
+      "Lean mass index, classified",
+      "History for each patient"
+    ],
+    "sections": [
+      {
+        "title": "Lean body mass",
+        "items": [
+          "Boer, James or Hume formula",
+          "Or enter the body fat percentage to get your fat-free mass"
+        ]
+      },
+      {
+        "title": "A classified index",
+        "items": [
+          "Lean mass index (LMI) and fat-free mass index (FFMI)",
+          "Ranges by sex for each formula"
+        ]
+      },
+      {
+        "title": "Patients and history",
+        "items": [
+          "Each measurement saved to a patient, with its date",
+          "Compared with the previous measurement",
+          "Charts from the current month to all time"
+        ]
+      },
+      {
+        "title": "Units and backup",
+        "items": [
+          "Weight in kg, lb or st; height in cm or ft",
+          "Export, import and share your database",
+          "Every formula and its scientific source inside the app"
+        ]
+      }
+    ],
+    "shots": [
+      "Know your lean body mass",
+      "Boer, James or Hume",
+      "Your lean mass index, classified",
+      "Lean mass over time",
+      "Every check-in, side by side",
+      "Patients and backups, built in"
+    ],
+    "free": "The free plan has ads and one patient. Switching the calculation, the formula or the chart period and exporting a backup ask you to watch a short video.",
+    "premium": [
+      "No ads or videos",
+      "Unlimited patients",
+      "Switch the calculation, the formula and the chart period freely",
+      "Backups without watching videos"
+    ],
+    "note": "The formulas are estimates based on scientific studies and do not replace an evaluation by a doctor or nutritionist."
+  },
+  "pt": {
+    "tagline": "Calculadora de massa magra e do índice FFMI",
+    "intro": "Estime sua massa magra pelas fórmulas de Boer, James ou Hume e veja massa, percentual e índice em um só resultado, com o histórico de cada paciente.",
+    "benefits": [
+      "Fórmulas de Boer, James e Hume",
+      "Índice de massa magra classificado",
+      "Histórico por paciente"
+    ],
+    "sections": [
+      {
+        "title": "Massa magra",
+        "items": [
+          "Fórmula de Boer, James ou Hume",
+          "Ou informe o percentual de gordura para ter a massa livre de gordura"
+        ]
+      },
+      {
+        "title": "Índice classificado",
+        "items": [
+          "Índice de massa magra (LMI) e de massa livre de gordura (FFMI)",
+          "Faixas por sexo para cada fórmula"
+        ]
+      },
+      {
+        "title": "Pacientes e histórico",
+        "items": [
+          "Cada medição salva em um paciente, com a data",
+          "Comparação com a medição anterior",
+          "Gráficos do mês atual até desde o início"
+        ]
+      },
+      {
+        "title": "Unidades e backup",
+        "items": [
+          "Peso em kg, lb ou st; altura em cm ou ft",
+          "Exporte, importe e compartilhe seu banco de dados",
+          "Cada fórmula e a sua fonte científica dentro do app"
+        ]
+      }
+    ],
+    "shots": [
+      "Conheça sua massa magra",
+      "Boer, James ou Hume",
+      "Seu índice de massa magra, classificado",
+      "Massa magra ao longo do tempo",
+      "Cada medição, lado a lado",
+      "Pacientes e backups, já inclusos"
+    ],
+    "free": "O plano grátis tem anúncios e um paciente. Trocar o cálculo, a fórmula ou o período do gráfico e exportar um backup pedem que você assista a um vídeo curto.",
+    "premium": [
+      "Sem anúncios nem vídeos",
+      "Pacientes ilimitados",
+      "Troca livre de cálculo, fórmula e período do gráfico",
+      "Backup sem assistir a vídeos"
+    ],
+    "note": "As fórmulas são estimativas baseadas em estudos científicos e não substituem a avaliação de um médico ou nutricionista."
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "slug": {
+    "en": "habitype",
+    "pt": "habitype"
+  },
+  "images": "habit-tracker",
+  "en": {
+    "tagline": "Habit tracker with your whole year on a map",
+    "intro": "Check off your day in one tap, follow your streak and see your consistency grow on a map of the whole year.",
+    "benefits": [
+      "The whole year on one map",
+      "A reminder for each habit",
+      "97 ready-made habits"
+    ],
+    "sections": [
+      {
+        "title": "Your day on one screen",
+        "items": [
+          "Check off today’s habits with one tap",
+          "Daily, weekly and monthly views",
+          "Your streak shows on every habit"
+        ]
+      },
+      {
+        "title": "Six kinds of habit",
+        "items": [
+          "A task, a checklist or steps, such as 8 glasses of water",
+          "A quantity in any unit you want, or time with a timer",
+          "Bad habit: mark every day you resist"
+        ]
+      },
+      {
+        "title": "Start in a minute",
+        "items": [
+          "97 ready-made habits for health, focus, study, finance, sleep and more",
+          "Or create your own, with icon, emoji, color and category"
+        ]
+      },
+      {
+        "title": "Consistency and reminders",
+        "items": [
+          "A map of the year and a monthly calendar with every completed day",
+          "A reminder at the time you choose",
+          "Repeat every day, on weekdays you pick or on days of the month"
+        ]
+      }
+    ],
+    "shots": [
+      "See your consistency grow",
+      "Check off in one tap",
+      "Track any kind of goal",
+      "Break bad habits",
+      "Understand your progress",
+      "Start in 1 minute"
+    ],
+    "free": "The free plan has up to 5 habits and 1 reminder per habit, with an ad before some actions.",
+    "premium": [
+      "No ads",
+      "Unlimited habits and several reminders per habit",
+      "Full statistics, with charts and insights",
+      "Backup to a file"
+    ]
+  },
+  "pt": {
+    "tagline": "Rastreador de hábitos com o ano num mapa",
+    "intro": "Marque o seu dia com um toque, acompanhe a sequência e veja a sua constância crescer no mapa do ano inteiro.",
+    "benefits": [
+      "O ano inteiro num mapa",
+      "Lembrete para cada hábito",
+      "97 hábitos prontos"
+    ],
+    "sections": [
+      {
+        "title": "Seu dia em uma tela",
+        "items": [
+          "Marque os hábitos de hoje com um toque",
+          "Visão diária, semanal e mensal",
+          "A sequência aparece em cada hábito"
+        ]
+      },
+      {
+        "title": "Seis tipos de hábito",
+        "items": [
+          "Tarefa, lista de tarefas ou passos, como 8 copos de água",
+          "Quantidade com a unidade que você quiser, ou tempo com cronômetro",
+          "Hábito ruim: marque cada dia em que você resistiu"
+        ]
+      },
+      {
+        "title": "Comece em um minuto",
+        "items": [
+          "97 hábitos prontos de saúde, foco, estudo, finanças, sono e mais",
+          "Ou crie o seu, com ícone, emoji, cor e categoria"
+        ]
+      },
+      {
+        "title": "Constância e lembretes",
+        "items": [
+          "Mapa do ano e calendário do mês com cada dia concluído",
+          "Aviso no horário que você escolher",
+          "Repita todo dia, em dias da semana ou em dias do mês"
+        ]
+      }
+    ],
+    "shots": [
+      "Veja sua constância crescer",
+      "Marque tudo em um toque",
+      "Acompanhe qualquer meta",
+      "Largue maus hábitos",
+      "Entenda seus padrões",
+      "Comece em 1 minuto"
+    ],
+    "free": "O plano grátis tem até 5 hábitos e 1 lembrete por hábito, com um anúncio antes de algumas ações.",
+    "premium": [
+      "Sem anúncios",
+      "Hábitos ilimitados e vários lembretes por hábito",
+      "Estatísticas completas, com gráficos e análises",
+      "Backup em arquivo"
+    ]
+  }
+}

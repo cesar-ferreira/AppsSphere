@@ -1,0 +1,111 @@
+{
+  "slug": {
+    "en": "bmr",
+    "pt": "tmb"
+  },
+  "images": "bmr",
+  "en": {
+    "tagline": "BMR and daily calorie calculator",
+    "intro": "Find out how many calories your body burns at rest, your basal metabolic rate, and how many you need each day for your routine.",
+    "benefits": [
+      "Three trusted formulas",
+      "Calories for your activity level",
+      "Calories burned in 12 activities"
+    ],
+    "sections": [
+      {
+        "title": "Basal metabolic rate",
+        "items": [
+          "Mifflin–St Jeor, Harris & Benedict or Roza & Shizgal",
+          "Calorie targets to lose, maintain or gain weight"
+        ]
+      },
+      {
+        "title": "Daily calories",
+        "items": [
+          "What you need each day at 5 activity levels, from sedentary to extremely active"
+        ]
+      },
+      {
+        "title": "Calories burned",
+        "items": [
+          "12 activities, such as walking, running, swimming, strength training and yoga",
+          "Worked out from your exercise time"
+        ]
+      },
+      {
+        "title": "Easy to use",
+        "items": [
+          "Weight in kg, lb or st; height in cm or ft",
+          "The app remembers the formula, the activity and the units",
+          "Every formula and its scientific source inside the app"
+        ]
+      }
+    ],
+    "shots": [
+      "Calories your body burns at rest",
+      "3 formulas, your choice",
+      "Daily calories for your routine",
+      "Calories burned by activity",
+      "Formulas you can check"
+    ],
+    "free": "Every calculation is free, with ads. To switch the calculation or the formula, you watch a short video.",
+    "premium": [
+      "No ads",
+      "Switch the calculation and the formula freely, without videos"
+    ],
+    "note": "The formulas are estimates based on scientific studies and do not replace an evaluation by a doctor or nutritionist."
+  },
+  "pt": {
+    "tagline": "Calculadora de TMB e calorias diárias",
+    "intro": "Descubra quantas calorias seu corpo gasta em repouso, a taxa metabólica basal, e quantas você precisa por dia para a sua rotina.",
+    "benefits": [
+      "Três fórmulas reconhecidas",
+      "Calorias para o seu nível de atividade",
+      "Gasto em 12 atividades"
+    ],
+    "sections": [
+      {
+        "title": "Taxa metabólica basal",
+        "items": [
+          "Mifflin–St Jeor, Harris & Benedict ou Roza & Shizgal",
+          "Metas de calorias para perder, manter ou ganhar peso"
+        ]
+      },
+      {
+        "title": "Calorias diárias",
+        "items": [
+          "Quanto você precisa por dia em 5 níveis de atividade, de sedentário a extremamente ativo"
+        ]
+      },
+      {
+        "title": "Calorias gastas",
+        "items": [
+          "12 atividades, como caminhada, corrida, natação, musculação e ioga",
+          "Conta feita pelo tempo de exercício"
+        ]
+      },
+      {
+        "title": "Fácil de usar",
+        "items": [
+          "Peso em kg, lb ou st; altura em cm ou ft",
+          "O app lembra a fórmula, a atividade e as unidades",
+          "Cada fórmula e a sua fonte científica dentro do app"
+        ]
+      }
+    ],
+    "shots": [
+      "Calorias que seu corpo gasta em repouso",
+      "3 fórmulas à sua escolha",
+      "Calorias diárias para sua rotina",
+      "Calorias gastas por atividade",
+      "Fórmulas que você pode conferir"
+    ],
+    "free": "Todos os cálculos são grátis, com anúncios. Para trocar de cálculo ou de fórmula, você assiste a um vídeo curto.",
+    "premium": [
+      "Sem anúncios",
+      "Troca livre de cálculo e de fórmula, sem vídeos"
+    ],
+    "note": "As fórmulas são estimativas baseadas em estudos científicos e não substituem a avaliação de um médico ou nutricionista."
+  }
+}

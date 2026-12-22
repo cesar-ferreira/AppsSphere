@@ -1,0 +1,119 @@
+{
+  "slug": {
+    "en": "sleep-sounds",
+    "pt": "sons-para-dormir"
+  },
+  "images": "white-noise",
+  "en": {
+    "tagline": "White noise and nature sounds, offline",
+    "intro": "Mix rain, forest, crickets and other sounds, each with its own volume, and let the timer fade everything out while you sleep.",
+    "benefits": [
+      "Mix rain, forest and crickets",
+      "A timer that turns itself off",
+      "Record your own sound"
+    ],
+    "sections": [
+      {
+        "title": "Mixer",
+        "items": [
+          "Combine sounds and set the volume of each one",
+          "Save the mixes you like best"
+        ]
+      },
+      {
+        "title": "Sounds",
+        "items": [
+          "Rain, drops, forest, wind, ocean, stream, crickets and birds",
+          "White noise",
+          "Heartbeat and shush for babies"
+        ]
+      },
+      {
+        "title": "Timer and sleep mode",
+        "items": [
+          "From 5 minutes to 24 hours, or with no limit",
+          "The volume fades out at the end",
+          "Sleep mode turns the screen black and the sound stays on"
+        ]
+      },
+      {
+        "title": "Your own sound",
+        "items": [
+          "Record with the microphone or import a WAV file",
+          "The app turns the recording into a seamless loop to mix"
+        ]
+      }
+    ],
+    "shots": [
+      "Mix your own sleep sounds",
+      "Sounds that work offline",
+      "Fades out while you sleep",
+      "Lights out. Sound stays on.",
+      "Record your own sound",
+      "Heartbeat and shush for little ones"
+    ],
+    "free": "The free plan has ads, mixes up to 3 sounds at once and keeps up to 3 mixes and 3 recorded sounds.",
+    "premium": [
+      "No ads",
+      "Up to 5 sounds at once",
+      "Unlimited mixes and recorded sounds",
+      "Fireplace, thunderstorm and night forest"
+    ]
+  },
+  "pt": {
+    "tagline": "Ruído branco e sons da natureza, sem internet",
+    "intro": "Misture chuva, floresta, grilos e outros sons, cada um com o seu volume, e deixe o timer baixar tudo aos poucos enquanto você dorme.",
+    "benefits": [
+      "Misture chuva, floresta e grilos",
+      "Timer que desliga sozinho",
+      "Grave o seu próprio som"
+    ],
+    "sections": [
+      {
+        "title": "Misturador",
+        "items": [
+          "Combine sons e ajuste o volume de cada um",
+          "Salve as misturas de que você mais gosta"
+        ]
+      },
+      {
+        "title": "Sons",
+        "items": [
+          "Chuva, gotas, floresta, vento, mar, riacho, grilos e pássaros",
+          "Ruído branco",
+          "Batimento cardíaco e “shhh” para bebês"
+        ]
+      },
+      {
+        "title": "Timer e modo sono",
+        "items": [
+          "De 5 minutos a 24 horas, ou sem limite",
+          "O volume baixa aos poucos no final",
+          "O modo sono deixa a tela preta e o som continua"
+        ]
+      },
+      {
+        "title": "Seu próprio som",
+        "items": [
+          "Grave pelo microfone ou importe um arquivo WAV",
+          "O app transforma a gravação num som contínuo para misturar"
+        ]
+      }
+    ],
+    "shots": [
+      "Misture seus sons para dormir",
+      "Sons que funcionam sem internet",
+      "Desliga suave enquanto você dorme",
+      "Luz apagada. Som ligado.",
+      "Grave seu próprio som",
+      "Batimentos e shhh para os pequenos"
+    ],
+    "free": "O plano grátis tem anúncios, mistura até 3 sons ao mesmo tempo e guarda até 3 misturas e 3 sons gravados.",
+    "premium": [
+      "Sem anúncios",
+      "Até 5 sons ao mesmo tempo",
+      "Misturas e sons gravados sem limite",
+      "Lareira, tempestade e floresta à noite"
+    ]
+  }
+}

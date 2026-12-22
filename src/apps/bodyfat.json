@@ -1,0 +1,121 @@
+{
+  "slug": {
+    "en": "body-fat",
+    "pt": "gordura-corporal"
+  },
+  "images": "body-fat",
+  "en": {
+    "tagline": "Body fat from skinfolds, measured with a caliper",
+    "intro": "Get body fat percentage with the Jackson & Pollock protocols for 3, 4 or 7 sites, see the classification for age and sex, and follow each patient over time.",
+    "benefits": [
+      "3, 4 and 7 skinfold protocols",
+      "History and charts for each patient",
+      "Works with a regular caliper"
+    ],
+    "sections": [
+      {
+        "title": "Skinfold body fat",
+        "items": [
+          "Jackson & Pollock with 3, 4 or 7 sites, for men and women",
+          "Density converted to body fat with Siri, Brozek or Behnke",
+          "Classification by age and sex"
+        ]
+      },
+      {
+        "title": "A guide to each fold",
+        "items": [
+          "Where to measure: chest, abdominal, thigh, triceps, subscapular, suprailiac and mid-axillary",
+          "Every formula explained inside the app"
+        ]
+      },
+      {
+        "title": "Patients and history",
+        "items": [
+          "Each assessment saved to a patient, with its date",
+          "Compared with the previous assessment",
+          "Charts from the current month to all time"
+        ]
+      },
+      {
+        "title": "Units and backup",
+        "items": [
+          "Folds in millimeters; weight in kg, lb or st; height in cm or ft",
+          "Export, import and share your database"
+        ]
+      }
+    ],
+    "shots": [
+      "Body fat percentage from skinfolds",
+      "3, 4 or 7 skinfold sites",
+      "Ranges for your age and sex",
+      "Track every patient",
+      "Every assessment, compared",
+      "Your patients, organized"
+    ],
+    "free": "The free plan has ads and one patient. Switching the protocol, the equation or the chart period and using the backup ask you to watch a short video.",
+    "premium": [
+      "No ads or videos",
+      "Unlimited patients",
+      "Switch the protocol, the equation and the chart period freely",
+      "Backups without watching videos"
+    ],
+    "note": "The formulas are estimates based on scientific studies and do not replace an evaluation by a doctor or nutritionist."
+  },
+  "pt": {
+    "tagline": "Gordura corporal por dobras cutâneas, com adipômetro",
+    "intro": "Calcule o percentual de gordura pelos protocolos de Jackson & Pollock com 3, 4 ou 7 dobras, veja a classificação para a idade e o sexo e acompanhe cada paciente.",
+    "benefits": [
+      "Protocolos de 3, 4 e 7 dobras",
+      "Histórico e gráficos por paciente",
+      "Funciona com adipômetro comum"
+    ],
+    "sections": [
+      {
+        "title": "Gordura por dobras cutâneas",
+        "items": [
+          "Jackson & Pollock com 3, 4 ou 7 dobras, para homens e mulheres",
+          "Densidade convertida em gordura por Siri, Brozek ou Behnke",
+          "Classificação por idade e sexo"
+        ]
+      },
+      {
+        "title": "Guia das dobras",
+        "items": [
+          "Onde medir: peitoral, abdominal, coxa, tríceps, subescapular, suprailíaca e axilar média",
+          "Cada fórmula explicada dentro do app"
+        ]
+      },
+      {
+        "title": "Pacientes e histórico",
+        "items": [
+          "Cada avaliação salva em um paciente, com a data",
+          "Comparação com a avaliação anterior",
+          "Gráficos do mês atual até desde o início"
+        ]
+      },
+      {
+        "title": "Unidades e backup",
+        "items": [
+          "Dobras em milímetros; peso em kg, lb ou st; altura em cm ou ft",
+          "Exporte, importe e compartilhe seu banco de dados"
+        ]
+      }
+    ],
+    "shots": [
+      "Percentual de gordura pelas dobras cutâneas",
+      "3, 4 ou 7 dobras cutâneas",
+      "Faixas para sua idade e sexo",
+      "Acompanhe cada paciente",
+      "Cada avaliação, comparada",
+      "Seus pacientes, organizados"
+    ],
+    "free": "O plano grátis tem anúncios e um paciente. Trocar o protocolo, a equação ou o período do gráfico e usar o backup pedem que você assista a um vídeo curto.",
+    "premium": [
+      "Sem anúncios nem vídeos",
+      "Pacientes ilimitados",
+      "Troca livre de protocolo, equação e período do gráfico",
+      "Backup sem assistir a vídeos"
+    ],
+    "note": "As fórmulas são estimativas baseadas em estudos científicos e não substituem a avaliação de um médico ou nutricionista."
+  }
+}

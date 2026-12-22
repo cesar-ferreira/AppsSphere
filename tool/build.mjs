@@ -10,6 +10,7 @@ import { cpSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { COOKIE, GLOBE } from '../src/templates/parts.mjs';
+import { appPage } from '../src/templates/app.mjs';
 import { home } from '../src/templates/home.mjs';
 import { notFound, privacy } from '../src/templates/privacy.mjs';
 
@@ -28,10 +29,19 @@ const site = {
   policies: 'https://raw.githubusercontent.com/cesar-ferreira/imc-privacy-policy/refs/heads/main/',
 };
 
+/** Catálogo. App publicado traz em `page` os textos da página dele (src/apps/<id>.json). */
 export const catalog = JSON.parse(read('src/apps.json'));
+for (const app of catalog.apps) if (app.play) app.page = JSON.parse(read(`src/apps/${app.id}.json`));
+const published = catalog.apps.filter((app) => app.page);
+
 export const strings = Object.fromEntries(LANGS.map((lang) => [lang, JSON.parse(read(`src/i18n/${lang}.json`))]));
 
-const urls = { home: { en: '/', pt: '/pt/' }, privacy: { en: '/privacy/', pt: '/pt/privacidade/' } };
+/** Endereço de cada página, por idioma. O sitemap e o teste de layout saem daqui. */
+export const urls = {
+  home: { en: '/', pt: '/pt/' },
+  ...Object.fromEntries(published.map(({ id, page: { slug } }) => [`app-${id}`, { en: `/apps/${slug.en}/`, pt: `/pt/apps/${slug.pt}/` }])),
+  privacy: { en: '/privacy/', pt: '/pt/privacidade/' },
+};
 const anchors = {
   en: { top: 'top', apps: 'apps', health: 'health', routine: 'routine', utilities: 'utilities', how: 'how-it-works', soon: 'coming-soon', faq: 'faq' },
   pt: { top: 'topo', apps: 'apps', health: 'saude', routine: 'rotina', utilities: 'utilidades', how: 'como-funciona', soon: 'em-breve', faq: 'perguntas' },
@@ -63,7 +73,7 @@ export const themes = {
 
 const modeCss = (mode) => Object.entries(themes).map(([id, modes]) => {
   const roles = Object.entries(modes[mode]).filter(([role]) => usedRoles.has(role)).map(([role, value]) => `--${role}:${value}`);
-  return `${id === 'core' ? ':root' : `[data-app="${id}"]`}{${roles.join(';')}}`;
+  return `${id === 'core' ? ':root,' : ''}[data-app="${id}"]{${roles.join(';')}}`;
 }).join('\n');
 
 const css = () => `/* Gerado por tool/build.mjs. Edite src/site.css e src/theme/apps.css. */
@@ -103,12 +113,14 @@ export const buildAll = ({ email }) => {
     anchors: anchors[lang],
     catalog,
     site: { ...site, email },
-    themeColor: { light: themes.core.light.surface, dark: themes.core.dark.surface },
+    themeColor: (id) => ({ light: themes[id].light.surface, dark: themes[id].dark.surface }),
   });
   const files = new Map();
   for (const lang of LANGS) {
-    files.set(`${urls.home[lang].slice(1)}index.html`, home(context(lang, 'home')));
-    files.set(`${urls.privacy[lang].slice(1)}index.html`, privacy(context(lang, 'privacy')));
+    const add = (page, render) => files.set(`${urls[page][lang].slice(1)}index.html`, render(context(lang, page)));
+    add('home', home);
+    add('privacy', privacy);
+    for (const app of published) add(`app-${app.id}`, (ctx) => appPage(ctx, app));
   }
   files.set('404.html', notFound(context('en', 'notFound'), context('pt', 'notFound')));
   files.set('assets/site.css', css());

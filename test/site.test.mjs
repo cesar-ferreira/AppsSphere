@@ -2,7 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { buildAll, catalog, strings, LANGS, ROOT, SITE_URL } from '../tool/build.mjs';
+import { buildAll, catalog, strings, urls, LANGS, ROOT, SITE_URL } from '../tool/build.mjs';
+import { falseClaims } from './claims.mjs';
 
 const read = (path) => readFileSync(new URL(path, ROOT), 'utf8');
 const sha = (path) => createHash('sha256').update(readFileSync(new URL(path, ROOT))).digest('hex');
@@ -12,6 +13,7 @@ const pages = buildAll({ email: EMAIL });
 const html = [...pages].filter(([path]) => path.endsWith('.html'));
 const HOME = { en: 'index.html', pt: 'pt/index.html' };
 const PRIVACY = { en: 'privacy/index.html', pt: 'pt/privacidade/index.html' };
+const fileOf = (page, lang) => `${urls[page][lang].slice(1)}index.html`;
 const published = catalog.apps.filter((app) => app.play);
 const section = (page, id) => {
   const match = pages.get(page).match(new RegExp(`<section[^>]*id="${id}"[\\s\\S]*?</section>`));
@@ -94,7 +96,7 @@ test('SITE-08: todo app tem ícone de verdade, e as telas existem no idioma da p
   for (const app of catalog.apps) assert.ok(existsSync(new URL(`assets/icons/${app.id}.png`, ROOT)), app.id);
   for (const lang of LANGS) {
     for (const id of catalog.screens) {
-      assert.ok(pages.get(HOME[lang]).includes(`/assets/screens/${lang}/${id}.jpg`), `${lang}/${id}`);
+      assert.ok(pages.get(HOME[lang]).includes(`/assets/screens/${lang}/${id}/1.jpg`), `${lang}/${id}`);
     }
   }
 });
@@ -123,6 +125,50 @@ test('SITE-11: a Minha 5x2 só aparece em português (a ficha dela é só para o
   assert.ok(!pages.get(HOME.en).includes('Minha 5x2'));
 });
 
+// ---- Páginas dos apps ----
+
+test('SITE-13: nenhum app promete o que a versão publicada não faz', () => {
+  for (const lang of LANGS) {
+    for (const app of published) {
+      const card = pages.get(HOME[lang]).match(new RegExp(`<article class="card"[^>]*data-card="${app.id}"[\\s\\S]*?</article>`))[0];
+      const [main] = pages.get(fileOf(`app-${app.id}`, lang)).split('<section class="sec others">');
+      assert.deepEqual(falseClaims(app.id, `${text(card)} ${text(main)}`), [], `${lang}: ${app.id}`);
+    }
+  }
+});
+
+test('SITE-14: todo app publicado tem página nos dois idiomas, com o caminho desde o início', () => {
+  for (const lang of LANGS) {
+    for (const app of published) {
+      const url = urls[`app-${app.id}`][lang];
+      const page = pages.get(fileOf(`app-${app.id}`, lang));
+      assert.match(url, lang === 'pt' ? /^\/pt\/apps\/[a-z-]+\/$/ : /^\/apps\/[a-z-]+\/$/);
+      assert.ok(pages.get(HOME[lang]).includes(`<a class="card-head" href="${url}"`), `${lang}: ${app.id} sem link no início`);
+      assert.ok(page.includes(`<h1>${app.name[lang]}</h1>`), url);
+      assert.ok(page.includes(`details?id=${app.play}"`), url);
+      assert.equal(page.includes(`apps.apple.com/app/id${app.ios}"`), Boolean(app.ios), url);
+      assert.ok(page.includes(`/main/${app.policy[lang]}"`), `${url} sem a política`);
+      assert.ok(page.includes(`<body data-app="${app.id}">`), `${url} sem as cores do app`);
+      for (const other of published) if (other !== app) assert.ok(page.includes(`href="${urls[`app-${other.id}`][lang]}"`), `${url} sem ${other.id}`);
+    }
+  }
+  const all = published.flatMap((app) => LANGS.map((lang) => urls[`app-${app.id}`][lang]));
+  assert.equal(new Set(all).size, all.length, 'endereço repetido');
+});
+
+test('SITE-15: os textos dos apps servem para Android e iPhone, e os de saúde trazem o aviso', () => {
+  for (const app of published) {
+    for (const lang of LANGS) {
+      const data = app.page[lang];
+      assert.doesNotMatch(JSON.stringify(data), /iphone|app store|google play/i, `${app.id} ${lang}`);
+      assert.ok(data.intro.length <= 175, `${app.id} ${lang}: descrição de ${data.intro.length} letras`);
+      assert.equal(Boolean(data.note), app.area === 'health', `${app.id} ${lang}: aviso de saúde`);
+    }
+    const shape = (value) => (Array.isArray(value) ? value.map(shape) : typeof value === 'object' ? Object.entries(value).map(([key, item]) => [key, shape(item)]) : 'texto');
+    assert.deepEqual(shape(app.page.en), shape(app.page.pt), `${app.id}: en e pt com partes diferentes`);
+  }
+});
+
 // ---- Idiomas, SEO e integridade ----
 
 test('en e pt têm as mesmas chaves, sem texto vazio', () => {
@@ -134,22 +180,22 @@ test('en e pt têm as mesmas chaves, sem texto vazio', () => {
   for (const app of catalog.apps) {
     for (const lang of app.langs ?? LANGS) {
       assert.ok(app.name[lang] && app.pitch[lang], `${app.id} ${lang}`);
-      if (app.play) assert.equal(app.benefits[lang].length, 3, `${app.id} ${lang}`);
+      if (app.play) assert.equal(app.page[lang].benefits.length, 3, `${app.id} ${lang}`);
     }
   }
 });
 
 test('cada página diz o próprio idioma, o canonical e a versão no outro idioma', () => {
-  const pairs = [[HOME, { en: '/', pt: '/pt/' }], [PRIVACY, { en: '/privacy/', pt: '/pt/privacidade/' }]];
-  for (const [files, urls] of pairs) {
+  assert.deepEqual([urls.home, urls.privacy], [{ en: '/', pt: '/pt/' }, { en: '/privacy/', pt: '/pt/privacidade/' }]);
+  for (const [name, url] of Object.entries(urls)) {
     for (const lang of LANGS) {
-      const page = pages.get(files[lang]);
+      const page = pages.get(fileOf(name, lang));
       assert.match(page, new RegExp(`<html lang="${lang === 'pt' ? 'pt-BR' : 'en'}"`));
-      assert.ok(page.includes(`<link rel="canonical" href="${SITE_URL}${urls[lang]}">`));
-      assert.ok(page.includes(`hreflang="en" href="${SITE_URL}${urls.en}"`));
-      assert.ok(page.includes(`hreflang="pt-BR" href="${SITE_URL}${urls.pt}"`));
-      assert.ok(page.includes(`hreflang="x-default" href="${SITE_URL}${urls.en}"`));
-      assert.ok(pages.get('sitemap.xml').includes(`<loc>${SITE_URL}${urls[lang]}</loc>`));
+      assert.ok(page.includes(`<link rel="canonical" href="${SITE_URL}${url[lang]}">`));
+      assert.ok(page.includes(`hreflang="en" href="${SITE_URL}${url.en}"`));
+      assert.ok(page.includes(`hreflang="pt-BR" href="${SITE_URL}${url.pt}"`));
+      assert.ok(page.includes(`hreflang="x-default" href="${SITE_URL}${url.en}"`));
+      assert.ok(pages.get('sitemap.xml').includes(`<loc>${SITE_URL}${url[lang]}</loc>`));
     }
   }
 });
@@ -164,7 +210,10 @@ test('arquivos e âncoras citados existem', () => {
     }
     for (const [, anchor] of page.matchAll(/href="#([^"]+)"/g)) assert.ok(page.includes(`id="${anchor}"`), `${path}: #${anchor}`);
   }
-  for (const lang of LANGS) assert.ok(existsSync(new URL(pages.get(HOME[lang]).match(/og:image" content="https:\/\/[^/]+\/([^"]+)/)[1], ROOT)), `og:image ${lang}`);
+  for (const [path, page] of html) {
+    const cover = page.match(/og:image" content="https:\/\/[^/]+\/([^"]+)/)?.[1];
+    assert.ok(path === '404.html' || existsSync(new URL(cover, ROOT)), `og:image ${path}`);
+  }
   for (const [, url] of pages.get('assets/site.css').matchAll(/url\("?(\/[^")]+)/g)) assert.ok(existsSync(new URL(url.slice(1), ROOT)), url);
 });
 

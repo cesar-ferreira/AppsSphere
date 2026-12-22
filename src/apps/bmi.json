@@ -1,0 +1,109 @@
+{
+  "slug": {
+    "en": "bmi",
+    "pt": "imc"
+  },
+  "images": "bmi",
+  "en": {
+    "tagline": "BMI calculator for adults and children",
+    "intro": "Enter weight and height and see your body mass index with the World Health Organization classification, explained in plain words.",
+    "benefits": [
+      "WHO ranges for adults",
+      "BMI for children by age and sex",
+      "What each range means"
+    ],
+    "sections": [
+      {
+        "title": "BMI for adults",
+        "items": [
+          "The range you are in: thinness, ideal weight, overweight or obesity",
+          "The WHO ranges on a color bar, with your result marked"
+        ]
+      },
+      {
+        "title": "BMI for children",
+        "items": [
+          "Classification by sex and age, in years or months",
+          "Tables based on WHO data"
+        ]
+      },
+      {
+        "title": "Easy to use",
+        "items": [
+          "Tap a card to change weight, height or age and recalculate right away",
+          "Weight in kg, lb or st; height in cm or ft"
+        ]
+      },
+      {
+        "title": "Understand the math",
+        "items": [
+          "The formula and the classification tables explained inside the app"
+        ]
+      }
+    ],
+    "shots": [
+      "Your BMI, clearly explained",
+      "Just weight and height",
+      "BMI for children too",
+      "Change a value, recalculate",
+      "The WHO ranges, explained"
+    ],
+    "free": "The adult and child calculations are free, with ads. To switch from one to the other, you watch a short video.",
+    "premium": [
+      "No ads",
+      "Switch between the adult and the child calculation freely, without videos"
+    ],
+    "note": "BMI is an estimate based on scientific studies and does not replace an evaluation by a health professional."
+  },
+  "pt": {
+    "tagline": "Calculadora de IMC para adultos e crianças",
+    "intro": "Informe peso e altura e veja seu índice de massa corporal com a classificação da Organização Mundial da Saúde, explicada em palavras simples.",
+    "benefits": [
+      "Faixas da OMS para adultos",
+      "IMC infantil por idade e sexo",
+      "O que cada faixa quer dizer"
+    ],
+    "sections": [
+      {
+        "title": "IMC de adultos",
+        "items": [
+          "A faixa em que você está: magreza, peso ideal, sobrepeso ou obesidade",
+          "As faixas da OMS numa barra colorida, com o seu resultado marcado"
+        ]
+      },
+      {
+        "title": "IMC infantil",
+        "items": [
+          "Classificação por sexo e idade, em anos ou meses",
+          "Tabelas com dados da OMS"
+        ]
+      },
+      {
+        "title": "Fácil de usar",
+        "items": [
+          "Toque em um cartão para mudar peso, altura ou idade e recalcular na hora",
+          "Peso em kg, lb ou st; altura em cm ou ft"
+        ]
+      },
+      {
+        "title": "Entenda a conta",
+        "items": [
+          "A fórmula e as tabelas de classificação explicadas dentro do app"
+        ]
+      }
+    ],
+    "shots": [
+      "Seu IMC, bem explicado",
+      "Só peso e altura",
+      "IMC para crianças também",
+      "Mude um valor e recalcule",
+      "As faixas da OMS, explicadas"
+    ],
+    "free": "Os cálculos de adulto e de criança são grátis, com anúncios. Para trocar de um para o outro, você assiste a um vídeo curto.",
+    "premium": [
+      "Sem anúncios",
+      "Troca livre entre o cálculo de adulto e o de criança, sem vídeos"
+    ],
+    "note": "O IMC é uma estimativa baseada em estudos científicos e não substitui a avaliação de um profissional de saúde."
+  }
+}

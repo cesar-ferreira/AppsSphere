@@ -1,0 +1,149 @@
+{
+  "slug": {
+    "en": "birthday-countdown",
+    "pt": "contagem-de-aniversarios"
+  },
+  "images": "birthday-countdown",
+  "en": {
+    "tagline": "Birthdays, gifts and messages, right on time",
+    "intro": "See how many days are left until each birthday or important date, plan the gift ahead and have the message ready on the day.",
+    "benefits": [
+      "A countdown for every date",
+      "Gift and message ideas",
+      "A reminder before each date"
+    ],
+    "sections": [
+      {
+        "title": "A countdown for every date",
+        "items": [
+          "Days left, the age the person is turning and the day of the week",
+          "Month and year calendar, with the special days of your country"
+        ]
+      },
+      {
+        "title": "Reminders",
+        "items": [
+          "A month, a week and 3 days before, the day before and on the day: you choose",
+          "A weekly summary and the time that suits you"
+        ]
+      },
+      {
+        "title": "Gifts",
+        "items": [
+          "Ideas with price and store link for each person",
+          "Follow each one: idea, bought, wrapped and given"
+        ]
+      },
+      {
+        "title": "Ready-to-send messages",
+        "items": [
+          "Caring, funny, formal or short, with the name and the age",
+          "Send through WhatsApp or any app"
+        ]
+      },
+      {
+        "title": "Anniversaries and parties",
+        "items": [
+          "Days together and milestones like 1,000 days",
+          "Group gifts: who has paid and what is left",
+          "A party with date, place and checklist"
+        ]
+      },
+      {
+        "title": "Your data",
+        "items": [
+          "Import from your phone’s contacts and calendar",
+          "Backup to a file, plus CSV and calendar (.ics) export"
+        ]
+      }
+    ],
+    "shots": [
+      "Remember the date, the gift and the wishes",
+      "Reminders at the right time",
+      "Gift ideas for everyone",
+      "Birthday wishes, ready to send",
+      "On the big day, nothing slips",
+      "Import birthdays from contacts",
+      "Anniversaries and special days",
+      "Group gifts and parties, sorted"
+    ],
+    "free": "Dates, reminders, gift ideas, messages and backup are free, with ads.",
+    "premium": [
+      "No ads",
+      "Gift budget, gift history and buying reminders",
+      "The full message library and photo cards",
+      "Background photos and more colors"
+    ]
+  },
+  "pt": {
+    "tagline": "Aniversários, presentes e mensagens na hora certa",
+    "intro": "Veja quantos dias faltam para cada aniversário ou data importante, planeje o presente com antecedência e tenha a mensagem pronta no dia.",
+    "benefits": [
+      "Contagem regressiva para cada data",
+      "Ideias de presente e de mensagem",
+      "Aviso antes de cada data"
+    ],
+    "sections": [
+      {
+        "title": "Contagem para cada data",
+        "items": [
+          "Quantos dias faltam, a idade que a pessoa vai fazer e o dia da semana",
+          "Calendário do mês e do ano, com as datas comemorativas do seu país"
+        ]
+      },
+      {
+        "title": "Lembretes",
+        "items": [
+          "Avisos 1 mês, 1 semana e 3 dias antes, na véspera e no dia: você escolhe",
+          "Resumo da semana e horário do seu jeito"
+        ]
+      },
+      {
+        "title": "Presentes",
+        "items": [
+          "Ideias com preço e link da loja para cada pessoa",
+          "Acompanhe cada um: ideia, comprado, embrulhado e entregue"
+        ]
+      },
+      {
+        "title": "Mensagens prontas",
+        "items": [
+          "Carinhosas, engraçadas, formais ou curtas, com o nome e a idade",
+          "Envie pelo WhatsApp ou por qualquer app"
+        ]
+      },
+      {
+        "title": "Namoro, casamento e festa",
+        "items": [
+          "Dias juntos e marcos como 1.000 dias",
+          "Vaquinha do presente: quem já pagou e quanto falta",
+          "Festa com data, local e lista do que fazer"
+        ]
+      },
+      {
+        "title": "Seus dados",
+        "items": [
+          "Importe dos contatos e do calendário do celular",
+          "Backup em arquivo e exportação em CSV e calendário (.ics)"
+        ]
+      }
+    ],
+    "shots": [
+      "Lembre da data, do presente e da mensagem",
+      "Avisos no tempo certo",
+      "Ideias de presente para cada pessoa",
+      "Mensagem de aniversário pronta",
+      "No dia, nada fica para trás",
+      "Aniversários dos contatos em segundos",
+      "Namoro, casamento e datas especiais",
+      "Vaquinha e festa organizadas"
+    ],
+    "free": "Datas, lembretes, ideias de presente, mensagens e backup são grátis, com anúncios.",
+    "premium": [
+      "Sem anúncios",
+      "Orçamento, histórico e lembrete de compra dos presentes",
+      "Biblioteca completa de mensagens e cartões com foto",
+      "Foto de fundo e mais cores"
+    ]
+  }
+}

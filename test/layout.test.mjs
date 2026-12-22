@@ -1,5 +1,5 @@
-/** Layout de verdade, no Chrome: cada página em 11 larguras. Sem o Chrome na máquina, o teste é pulado. */
-import { test } from 'node:test';
+/** Layout de verdade, no Chrome: cada página em 11 larguras, um idioma por vez em paralelo. Sem o Chrome, é pulado. */
+import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFile } from 'node:child_process';
 import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
@@ -7,10 +7,10 @@ import { createServer } from 'node:http';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { promisify } from 'node:util';
-import { buildAll, ROOT } from '../tool/build.mjs';
+import { buildAll, LANGS, ROOT, urls } from '../tool/build.mjs';
 
 const CHROME = process.env.CHROME ?? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const PAGES = ['/', '/pt/', '/privacy/', '/pt/privacidade/', '/404.html'];
+const PAGES = Object.fromEntries(LANGS.map((lang) => [lang, [...Object.values(urls).map((url) => url[lang]), ...(lang === 'en' ? ['/404.html'] : [])]]));
 const WIDTHS = [320, 360, 390, 640, 641, 768, 960, 1000, 1001, 1100, 1440];
 const TYPES = { html: 'text/html; charset=utf-8', css: 'text/css', svg: 'image/svg+xml', png: 'image/png', jpg: 'image/jpeg', woff2: 'font/woff2' };
 
@@ -45,13 +45,13 @@ const measureAll = async (pages, widths) => {
   document.getElementById('out').textContent = `INICIO${JSON.stringify(defects.flat())}FIM`;
 };
 
-test('SITE-12: sem rolagem lateral, texto vazando nem alvo de toque menor que 44 px, de 320 a 1440 px', { skip: !existsSync(CHROME) && 'sem o Chrome', timeout: 60000 }, async () => {
+const check = async (pages) => {
   const files = buildAll({ email: 'pessoa@dominio.test' });
   const server = createServer((request, response) => {
     const path = decodeURIComponent(new URL(request.url, 'http://local').pathname).slice(1);
     const file = path === '' || path.endsWith('/') ? `${path}index.html` : path;
     response.setHeader('content-type', TYPES[file.split('.').pop()] ?? 'text/plain');
-    if (file === 'medir.html') return response.end(`<!DOCTYPE html><body><pre id="out"></pre><script>(${measureAll})(${JSON.stringify(PAGES)}, ${JSON.stringify(WIDTHS)})</script>`);
+    if (file === 'medir.html') return response.end(`<!DOCTYPE html><body><pre id="out"></pre><script>(${measureAll})(${JSON.stringify(pages)}, ${JSON.stringify(WIDTHS)})</script>`);
     if (files.has(file)) return response.end(files.get(file));
     const local = new URL(file, ROOT);
     if (file.startsWith('assets/') && !file.includes('..') && existsSync(local)) return response.end(readFileSync(local));
@@ -70,4 +70,8 @@ test('SITE-12: sem rolagem lateral, texto vazando nem alvo de toque menor que 44
     server.close();
     rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
   }
+};
+
+describe('SITE-12: sem rolagem lateral, texto vazando nem alvo de toque menor que 44 px, de 320 a 1440 px', { concurrency: true, skip: !existsSync(CHROME) && 'sem o Chrome' }, () => {
+  for (const lang of LANGS) it(`páginas em ${lang}`, { timeout: 60000 }, () => check(PAGES[lang]));
 });
